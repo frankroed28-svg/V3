@@ -540,12 +540,12 @@
   "for stort spread": 19
  },
  "liqs": {
-  "Binance": 2511,
-  "OKX": 2440,
+  "Binance": 2512,
+  "OKX": 2441,
   "Gate": 1737,
   "Bybit": 2030
  },
- "updated": 1796773070.8900576,
+ "updated": 1796773372.371062,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
