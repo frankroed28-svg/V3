@@ -1,17 +1,17 @@
 # v3 Liquidation Hunter (papirpenge)
 
-Opdateret 08/12 22:01. Kører. Startet 08/12 12:37.
+Opdateret 08/12 22:07. Kører. Startet 08/12 12:37.
 
 | | |
 |---|---|
-| **Saldo** | **$489.58** |
-| Resultat | $-10.42 |
-| Afgjorte handler | 27 (17 vundet) |
-| Åbne handler | 2 |
+| **Saldo** | **$484.42** |
+| Resultat | $-15.58 |
+| Afgjorte handler | 28 (17 vundet) |
+| Åbne handler | 1 |
 | Betalt i gebyr | $1.93 |
 | Kaskader set | 750 |
 
-Modellen ventede 69% vundne. Det blev 63%.
+Modellen ventede 68% vundne. Det blev 61%.
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -19,6 +19,7 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Tid | Mønt | Gæt | Pris | Resultat |
 |---|---|---|---|---|
+| 08/12 21:56 | BTC | op | 21¢ | $-5.16 |
 | 08/12 21:45 | BTC | ned | 82¢ | $+2.10 |
 | 08/12 21:22 | BTC | op | 60¢ | $-3.06 |
 | 08/12 19:43 | ETH | ned | 74¢ | $-10.01 |
@@ -38,7 +39,6 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | 08/12 16:25 | XRP | ned | 79¢ | $+2.67 |
 | 08/12 16:25 | BTC | ned | 82¢ | $-5.17 |
 | 08/12 15:45 | DOGE | ned | 81¢ | $+2.37 |
-| 08/12 15:45 | SOL | ned | 85¢ | $+1.79 |
 
 ## Datakilder
 
@@ -47,7 +47,7 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | Binance | forbundet | 2382 |
 | Bybit | forbundet | 1974 |
 | Gate | forbundet | 1689 |
-| OKX | forbundet | 2177 |
+| OKX | forbundet | 2180 |
 
 ## Markeder på Polymarket
 
