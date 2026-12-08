@@ -4,7 +4,7 @@
 
 Se resultatet i [data/STATUS.md](data/STATUS.md). Det opdateres cirka hvert 5. minut.
 
-Dashboard: https://frankroed28-svg.github.io/v3/ (siden ligger på branch `gh-pages`).
+Dashboard: https://frankroed28-svg.github.io/V3/ (siden ligger på branch `gh-pages`).
 
 ## Sådan virker den
 
