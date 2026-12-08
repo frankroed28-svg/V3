@@ -1,0 +1,25 @@
+{
+ "cash": 500.0,
+ "open": [],
+ "closed": [],
+ "since": 1796729834.3506908,
+ "cascades": 0,
+ "skips": {},
+ "liqs": {
+  "Binance": 2
+ },
+ "updated": 1796729924.390922,
+ "running": true,
+ "feeds": {
+  "Binance": "forbundet",
+  "OKX": "forbundet",
+  "Bybit": "forbundet",
+  "Gate": "forbundet"
+ },
+ "mu": {
+  "BTC": 0.002,
+  "ETH": 0.002,
+  "SOL": 0.002,
+  "XRP": 0.002
+ }
+}
