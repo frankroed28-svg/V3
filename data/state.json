@@ -104,25 +104,27 @@
   "under minimum eller risikoloft": 5
  },
  "liqs": {
-  "Binance": 276,
+  "Binance": 277,
   "OKX": 284,
-  "Gate": 165,
+  "Gate": 166,
   "Bybit": 169
  },
- "updated": 1796736218.0309553,
+ "updated": 1796736356.308619,
  "running": true,
  "feeds": {
+  "OKX": "forbundet",
   "Binance": "forbundet",
-  "Bybit": "forbundet",
   "Gate": "forbundet",
-  "OKX": "forbundet"
+  "Bybit": "forbundet"
  },
  "mu": {
-  "BTC": 0.014000000000000002,
-  "ETH": 0.021333333333333336,
-  "SOL": 0.012,
+  "BTC": 0.002,
+  "ETH": 0.002,
+  "SOL": 0.002,
   "XRP": 0.002,
-  "DOGE": 0.002
+  "DOGE": 0.002,
+  "HYPE": 0.002,
+  "BNB": 0.002
  },
  "cascade_log": [
   {
@@ -311,6 +313,8 @@
   "ETH": "\u00e5bent",
   "SOL": "\u00e5bent",
   "XRP": "\u00e5bent",
-  "DOGE": "\u00e5bent"
+  "DOGE": "\u00e5bent",
+  "HYPE": "\u00e5bent",
+  "BNB": "\u00e5bent"
  }
 }
