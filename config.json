@@ -1,0 +1,20 @@
+{
+  "start_usd": 1000,
+  "assets": ["BTC", "ETH", "SOL", "XRP"],
+  "hawkes_alpha": 0.06,
+  "hawkes_beta": 0.10,
+  "cascade_multiple": 5,
+  "cascade_min_rise": 0.10,
+  "ofi_min": 0.30,
+  "ofi_smooth_sec": 2,
+  "drift_k": 1.0,
+  "basis_bp": 1.0,
+  "min_edge": 0.025,
+  "max_spread": 0.03,
+  "kelly": 0.25,
+  "max_bet": 0.02,
+  "max_exposure": 0.05,
+  "entry_min_left": 20,
+  "entry_max_left": 270,
+  "latency_sec": 0.3
+}

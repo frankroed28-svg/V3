@@ -1,0 +1,29 @@
+# v3 Liquidation Hunter
+
+**Kun papirpenge.** Ingen wallet, ingen nøgler og ingen kode, der kan sende en ordre. Starter med $1.000.
+
+Se resultatet i [data/STATUS.md](data/STATUS.md). Det opdateres cirka hvert 10. minut.
+
+## Sådan virker den
+
+1. Lytter på tvangslukninger (likvidationer) i BTC, ETH, SOL og XRP fra OKX, Bybit, Binance og Gate.
+2. En Hawkes-proces måler, om de kommer hurtigere og hurtigere: `λ(t) = μ + Σ α·e^(−β(t − tᵢ))`.
+3. Ved en kaskade viser ordrebogen retningen: `OFI = (Q_bid − Q_ask) / (Q_bid + Q_ask)`.
+4. Den regner sandsynligheden for op eller ned i Polymarkets 5-minutters marked og læser den rigtige ordrebog.
+5. Den køber kun, hvis fordelen er mindst 2,5 cent pr. andel efter gebyr. Ellers gør den ingenting.
+6. Handlen holdes til udløb og afregnes efter Polymarkets officielle resultat.
+
+Indsatsen er kvart Kelly, højst 2 % af saldoen pr. handel og 5 % i alt.
+
+## Ærligt talt
+
+- Opslaget på X viser formlerne, men ikke indstillingerne. Tallene i `config.json` er mine startgæt og er ikke testet på historik.
+- Prisen kommer fra OKX. Polymarket afgør på Chainlinks 60-sekunders gennemsnit, så tætte markeder kan falde anderledes ud.
+- Børserne sender ikke alle likvidationer ud, og nogle kommer forsinket.
+- Papirhandler er venligere end virkeligheden: ingen andre når at tage ordren først.
+
+## Start og stop
+
+- **Start:** ret en linje i `START`. En kørsel varer cirka 23 timer. Saldoen fortsætter.
+- **Stop:** åbn Actions, vælg kørslen og tryk *Cancel workflow*.
+- **Nulstil:** slet `data/state.json`, mens botten er stoppet.

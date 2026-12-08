@@ -1,0 +1,138 @@
+import asyncio
+import json
+import math
+import random
+import sys
+import time
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).parent))
+import bot
+import model as m
+
+CFG = bot.CFG
+
+
+def test_hawkes_matches_formula():
+    h = m.Hawkes(.06, .1, 0)
+    for t in (100, 103, 104):
+        h.add(t, -1)
+    lam, mu = h.read(110)
+    assert lam == pytest.approx(mu + sum(.06 * math.exp(-.1 * (110 - t)) for t in (100, 103, 104)))
+    assert h.net < 0
+
+
+def test_one_liquidation_is_not_a_cascade_but_a_burst_is():
+    h = m.Hawkes(.06, .1, 0)
+    h.add(1000, -1)
+    lam, mu = h.read(1000)
+    assert lam < m.cascade_threshold(mu, CFG)
+    h.add(1001, -1); h.add(1002, -1)
+    lam, mu = h.read(1002)
+    assert lam >= m.cascade_threshold(mu, CFG)
+
+
+def test_direction():
+    assert m.ofi(10, 30) == -.5
+    assert m.direction(1, .5, -.5, -.1, CFG) == -1
+    assert m.direction(1, .5, -.5, .1, CFG) == 0
+    assert m.direction(.1, .5, -.5, -.1, CFG) == 0
+
+
+@pytest.mark.parametrize("left", [200, 30])
+def test_probability_against_simulation(left):
+    rnd, sig, s0, k = random.Random(1), 1e-4, 100.0, 99.97
+    ups = 0
+    for _ in range(4000):
+        x, path = 0.0, []
+        for _ in range(left):
+            x += rnd.gauss(0, sig)
+            path.append(s0 * math.exp(x))
+        tail = ([99.95] * (60 - left) + path)[-60:]
+        ups += sum(tail) / 60 >= k
+    assert m.prob_up(s0, k, left, sig, 99.95, basis_bp=0) == pytest.approx(ups / 4000, abs=.03)
+
+
+def test_fee_and_walk():
+    assert 100 * m.fee_per_share(.5, .05) == pytest.approx(1.25)
+    shares, paid, fees = m.walk([(.52, 100), (.50, 10), (.60, 100)], 20, .60, .025, .05)
+    assert paid + fees == pytest.approx(20)
+    assert paid / shares < .52
+    assert m.walk([(.58, 100)], 20, .60, .025, .05)[0] == 0
+
+
+def test_stake_is_capped():
+    assert m.stake(.9, .5, 1000, CFG) == 20
+    assert m.stake(.4, .5, 1000, CFG) == 0
+
+
+def raw_market(**kw):
+    return {"outcomes": '["Up","Down"]', "clobTokenIds": '["u","d"]', "feesEnabled": True,
+            "feeSchedule": {"rate": .05, "exponent": 1}, "orderMinSize": 5, "acceptingOrders": True,
+            "resolutionSource": "https://data.chain.link/streams/btc-usd-twap-60s-streams", **kw}
+
+
+def test_winner_only_when_final():
+    assert bot.parse_winner(raw_market(closed=False, outcomePrices='["1","0"]')) is None
+    assert bot.parse_winner(raw_market(closed=True, outcomePrices='["0.6","0.4"]')) is None
+    assert bot.parse_winner(raw_market(closed=True, outcomePrices='["0","1"]')) == "down"
+
+
+def test_missing_fee_blocks_trading():
+    with pytest.raises(ValueError):
+        bot.parse_market(raw_market(feeSchedule=None))
+
+
+def test_exchange_liquidation_sides(tmp_path, monkeypatch):
+    b = make_bot(tmp_path, monkeypatch)
+    b.on_bybit({"topic": "allLiquidation.BTCUSDT", "data": [{"s": "BTCUSDT", "S": "Buy"}]})
+    b.on_binance({"e": "forceOrder", "o": {"s": "BTCUSDT", "S": "SELL"}})
+    msg = {"arg": {"channel": "liquidation-orders"}, "data": [{"instId": "BTC-USDT-SWAP", "details": [
+        {"ts": "1", "bkPx": "1", "sz": "1", "side": "sell"}]}]}
+    b.on_okx(msg); b.on_okx(msg)
+    b.on_gate({"event": "update", "result": [{"contract": "BTC_USDT"}]})
+    h = b.a["BTC"].hawkes
+    assert len(h.events) == 4  # OKX-dubletten tæller ikke
+    assert h.net == pytest.approx(-.18, abs=.001)
+
+
+def make_bot(tmp_path, monkeypatch):
+    monkeypatch.setattr(bot, "DATA", tmp_path)
+    acc = bot.Account(tmp_path / "state.json")
+    monkeypatch.setattr(bot, "Account", lambda: acc)
+    return bot.Bot()
+
+
+def test_whole_trade_from_cascade_to_settlement(tmp_path, monkeypatch):
+    b = make_bot(tmp_path, monkeypatch)
+    now = 1_800_000_100.0
+    start = int(now) // 300 * 300
+    now = start + 100.0
+    monkeypatch.setattr(bot.time, "time", lambda: now)
+    monkeypatch.setitem(bot.CFG, "latency_sec", 0)
+    a, rnd, x = b.a["BTC"], random.Random(2), 50000.0
+    for s in range(int(now) - 700, int(now)):
+        x *= 1 + rnd.gauss(0, 5e-5)
+        a.prices.add(s, x)
+    a.mid, a.mid_t = a.prices.mean(start - 60, start), now
+    a.ofi, a.ofi_t = -.8, now
+    for _ in range(5):
+        a.hawkes.add(now, -1)
+
+    def fake(url, **q):
+        if url == bot.CLOB:
+            assert q["token_id"] == "d"
+            return {"asks": [{"price": ".50", "size": "500"}], "bids": [{"price": ".49", "size": "500"}]}
+        return [raw_market(closed="closed" in q, outcomePrices='["0","1"]')]
+    monkeypatch.setattr(bot, "fetch", fake)
+    assert asyncio.run(b.hunt("BTC", start)) is None
+    pos = b.acc.s["open"][0]
+    assert pos["side"] == "down" and 5 <= pos["cost"] <= 20.0001
+    assert b.acc.s["cash"] == pytest.approx(1000 - pos["cost"])
+    b.acc.s = json.loads((tmp_path / "state.json").read_text())  # genstart
+    pos = b.acc.s["open"][0]
+    b.acc.settle(pos, "down")
+    assert b.acc.s["cash"] == pytest.approx(1000 - pos["cost"] + pos["shares"])
+    assert "1 (1 vundet)" in bot.status(b.acc.s, {"OKX": "forbundet"})
