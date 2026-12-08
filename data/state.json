@@ -3,26 +3,27 @@
  "open": [],
  "closed": [],
  "since": 1796729834.3506908,
- "cascades": 4,
+ "cascades": 5,
  "skips": {
-  "ordrebog uklar": 8,
-  "varmer op": 1
+  "ordrebog uklar": 10,
+  "varmer op": 4
  },
  "liqs": {
   "Binance": 3,
-  "OKX": 8
+  "OKX": 8,
+  "Gate": 4
  },
- "updated": 1796730225.90573,
+ "updated": 1796730361.5821576,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
-  "OKX": "forbundet",
   "Bybit": "forbundet",
-  "Gate": "forbundet"
+  "Gate": "forbundet",
+  "OKX": "forbundet"
  },
  "mu": {
-  "BTC": 0.006,
-  "ETH": 0.002,
+  "BTC": 0.002,
+  "ETH": 0.002666666666666667,
   "SOL": 0.002,
   "XRP": 0.002
  },
@@ -50,6 +51,12 @@
    "coin": "ETH",
    "lam": 0.10891607200575654,
    "ofi": 0.572147976037666
+  },
+  {
+   "t": 1796730335.000544,
+   "coin": "ETH",
+   "lam": 0.15820678988189676,
+   "ofi": -0.5144460099085787
   }
  ]
 }
