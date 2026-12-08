@@ -1,6 +1,6 @@
 {
   "start_usd": 500,
-  "assets": ["BTC", "ETH", "SOL", "XRP", "DOGE"],
+  "assets": ["BTC", "ETH", "SOL", "XRP", "DOGE", "HYPE", "BNB"],
   "hawkes_alpha": 0.06,
   "hawkes_beta": 0.10,
   "cascade_multiple": 5,

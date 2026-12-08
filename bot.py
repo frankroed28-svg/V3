@@ -189,6 +189,9 @@ class Bot:
                         if raw == "pong":
                             continue
                         d = json.loads(raw)
+                        if name == "OKX" and d.get("event") == "error":
+                            self.log("OKX afviste en kanal:", raw[:200])  # de andre mønter kører videre
+                            continue
                         if d.get("event") == "error" or d.get("success") is False or d.get("error"):
                             raise ConnectionError(raw[:150])
                         handler(d)
@@ -362,6 +365,8 @@ class Bot:
                 mk = parse_market(rows[0]) if rows else None
                 out[c] = ("findes ikke" if not mk else "anden afgørelse" if not mk["twap"]
                           else "åbent" if mk["open"] else "lukket")
+                if time.time() - self.a[c].mid_t > 60 or time.time() - self.a[c].ofi_t > 60:
+                    out[c] += ", men ingen pris fra OKX"
             except Exception as e:
                 out[c] = f"fejl ({type(e).__name__})"
         self.acc.s["markets"] = out
