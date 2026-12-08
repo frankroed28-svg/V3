@@ -11,11 +11,11 @@
  },
  "liqs": {
   "Binance": 8,
-  "OKX": 11,
+  "OKX": 12,
   "Gate": 5,
   "Bybit": 3
  },
- "updated": 1796730663.090267,
+ "updated": 1796730964.648081,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
@@ -25,7 +25,7 @@
  },
  "mu": {
   "BTC": 0.002,
-  "ETH": 0.008,
+  "ETH": 0.006925372173136386,
   "SOL": 0.002,
   "XRP": 0.002
  },
