@@ -8,7 +8,7 @@ Dashboard: https://frankroed28-svg.github.io/V3/ (siden ligger på branch `gh-pa
 
 ## Sådan virker den
 
-1. Lytter på tvangslukninger (likvidationer) i BTC, ETH, SOL og XRP fra OKX, Bybit, Binance og Gate.
+1. Lytter på tvangslukninger (likvidationer) i BTC, ETH, SOL, XRP og DOGE fra OKX, Bybit, Binance og Gate.
 2. En Hawkes-proces måler, om de kommer hurtigere og hurtigere: `λ(t) = μ + Σ α·e^(−β(t − tᵢ))`.
 3. Ved en kaskade viser ordrebogen retningen: `OFI = (Q_bid − Q_ask) / (Q_bid + Q_ask)`.
 4. Den regner sandsynligheden for op eller ned i Polymarkets 5-minutters marked og læser den rigtige ordrebog.

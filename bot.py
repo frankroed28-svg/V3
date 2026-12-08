@@ -353,9 +353,23 @@ class Bot:
         self.acc.save()
         (DATA / "STATUS.md").write_text(status(self.acc.s, self.feeds, running))
 
+    async def check_markets(self):
+        """Viser i status, om hver mønt har et marked, botten må handle på."""
+        start, out = int(time.time()) // STEP * STEP, {}
+        for c in self.a:
+            try:
+                rows = await asyncio.to_thread(fetch, GAMMA, slug=f"{c.lower()}-updown-5m-{start}")
+                mk = parse_market(rows[0]) if rows else None
+                out[c] = ("findes ikke" if not mk else "anden afgørelse" if not mk["twap"]
+                          else "åbent" if mk["open"] else "lukket")
+            except Exception as e:
+                out[c] = f"fejl ({type(e).__name__})"
+        self.acc.s["markets"] = out
+
     async def reporter(self, every, commit):
         await asyncio.sleep(90)
         while True:
+            await self.check_markets()
             self.report()
             if commit:
                 await asyncio.to_thread(push, self.log)
@@ -405,6 +419,9 @@ def status(s, feeds, running=True):
         out.append("")
     out += ["## Datakilder", "", "| Kilde | Status | Likvidationer |", "|---|---|---|"]
     out += [f"| {k} | {v} | {s['liqs'].get(k, 0)} |" for k, v in sorted(feeds.items())]
+    if s.get("markets"):
+        out += ["", "## Markeder på Polymarket", "", "| Mønt | Marked |", "|---|---|"]
+        out += [f"| {k} | {v} |" for k, v in s["markets"].items()]
     if s["skips"]:
         out += ["", "## Hvorfor den lod være", "", "Tjek under kaskader, cirka ét i sekundet.", "",
                 "| Grund | Tjek |", "|---|---|"]
