@@ -2,7 +2,9 @@
 
 **Kun papirpenge.** Ingen wallet, ingen nøgler og ingen kode, der kan sende en ordre. Starter med $1.000.
 
-Se resultatet i [data/STATUS.md](data/STATUS.md). Det opdateres cirka hvert 10. minut.
+Se resultatet i [data/STATUS.md](data/STATUS.md). Det opdateres cirka hvert 5. minut.
+
+Dashboard: https://frankroed28-svg.github.io/v3/ (siden ligger på branch `gh-pages`).
 
 ## Sådan virker den
 

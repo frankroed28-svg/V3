@@ -312,6 +312,8 @@ class Bot:
                 hot = lam >= m.cascade_threshold(mu, CFG)
                 if hot and not a.in_cascade:
                     self.acc.s["cascades"] += 1
+                    self.acc.s["cascade_log"] = (self.acc.s.get("cascade_log", []) + [
+                        {"t": t, "coin": coin, "lam": lam, "ofi": a.ofi}])[-30:]
                     self.log("KASKADE", coin, f"lambda {lam:.3f} mu {mu:.3f} OFI {a.ofi:+.2f}")
                 a.in_cascade = hot
                 if (hot and not a.busy and CFG["entry_min_left"] < left < CFG["entry_max_left"]
@@ -339,6 +341,10 @@ class Bot:
 
     # ---------- rapport ----------
     def report(self, running=True):
+        # Bruges af dashboardet på branch gh-pages
+        t = time.time()
+        self.acc.s.update(updated=t, running=running, feeds=dict(self.feeds),
+                          mu={c: a.hawkes.mu(t) for c, a in self.a.items()})
         self.acc.save()
         (DATA / "STATUS.md").write_text(status(self.acc.s, self.feeds, running))
 
@@ -352,7 +358,7 @@ class Bot:
 
     async def run(self, seconds, commit):
         tasks = [asyncio.create_task(c) for c in
-                 self.feed_tasks() + [self.ticker(), self.settler(), self.reporter(600, commit)]]
+                 self.feed_tasks() + [self.ticker(), self.settler(), self.reporter(300, commit)]]
         done, _ = await asyncio.wait(tasks, timeout=seconds, return_when=asyncio.FIRST_COMPLETED)
         for x in tasks:
             x.cancel()
