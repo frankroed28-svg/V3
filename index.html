@@ -76,7 +76,7 @@ td,th{padding:6px 8px 6px 0;border-bottom:1px solid var(--line)}td:last-child,th
 </main>
 <script>
 'use strict';
-const COINS=['BTC','ETH','SOL','XRP'],RAW='https://raw.githubusercontent.com/frankroed28-svg/v3/main/';
+const COINS=['BTC','ETH','SOL','XRP'],RAW='https://raw.githubusercontent.com/frankroed28-svg/V3/main/';
 // Samme formler som model.py. config.json fra repoet overskriver tallene her.
 let cfg={hawkes_alpha:.06,hawkes_beta:.1,cascade_multiple:5,cascade_min_rise:.1,ofi_smooth_sec:2,start_usd:1000},bot=null,sel='BTC';
 const N=14,$=i=>document.getElementById(i),now=()=>Date.now()/1e3;
@@ -127,7 +127,7 @@ function age(){
   if(!bot?.updated)return;const min=Math.floor((now()-bot.updated)/60),old=min>25||bot.running===false;
   $('updated').textContent=`Bottens tal er fra kl. ${tm(bot.updated)}`;
   $('warn').hidden=!old;
-  if(old)$('warn').innerHTML=`Botten har ikke skrevet siden ${day(bot.updated)}. <a style="color:var(--amber)" href="https://github.com/frankroed28-svg/v3/edit/main/START">Ret en linje i START og gem</a>, hvis den er stoppet.`;
+  if(old)$('warn').innerHTML=`Botten har ikke skrevet siden ${day(bot.updated)}. <a style="color:var(--amber)" href="https://github.com/frankroed28-svg/V3/edit/main/START">Ret en linje i START og gem</a>, hvis den er stoppet.`;
 }
 function drawTape(){$('tape').innerHTML=tape.length?`<table><tr><th>Tid</th><th>Mønt</th><th>Lukket</th><th>Børs</th><th>Pris</th></tr>${tape.map(x=>`<tr><td>${new Date(x.t*1e3).toLocaleTimeString('da-DK')}</td><td>${x.c}</td><td>${sw(x.push)}${x.push>0?'short':x.push<0?'long':'ukendt'}</td><td>${x.src}</td><td>${nf(x.px,x.px>100?1:4)}</td></tr>`).join('')}</table>`:'<p class="dim">Venter på den næste. Der kan gå et par minutter, når markedet er roligt.</p>'}
 function drawLive(){
