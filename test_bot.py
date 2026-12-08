@@ -127,7 +127,11 @@ def test_whole_trade_from_cascade_to_settlement(tmp_path, monkeypatch):
             return {"asks": [{"price": ".50", "size": "500"}], "bids": [{"price": ".49", "size": "500"}]}
         return [raw_market(closed="closed" in q, outcomePrices='["0","1"]')]
     monkeypatch.setattr(bot, "fetch", fake)
+    monkeypatch.setitem(bot.CFG, "max_price", .45)
+    assert asyncio.run(b.hunt("BTC", start)) == "pris for høj eller lav"
+    monkeypatch.setitem(bot.CFG, "max_price", .85)
     assert asyncio.run(b.hunt("BTC", start)) is None
+    assert b.acc.s["open"][0]["p"] == pytest.approx((b.acc.s["open"][0]["p_raw"] + .495) / 2)
     pos = b.acc.s["open"][0]
     assert pos["side"] == "down" and 5 <= pos["cost"] <= 20.0001
     assert b.acc.s["cash"] == pytest.approx(CFG["start_usd"] - pos["cost"])

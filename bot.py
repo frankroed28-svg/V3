@@ -265,7 +265,7 @@ class Bot:
         if start + STEP - t < CFG["entry_min_left"]:
             return "for sent"
         # Sandsynligheden er fra FØR ventetiden, bogen er fra EFTER. Det er den ærlige rækkefølge.
-        p = est[0] if side == "up" else 1 - est[0]
+        raw = est[0] if side == "up" else 1 - est[0]
         asks = [(float(x["price"]), float(x["size"])) for x in book.get("asks", [])]
         bids = [float(x["price"]) for x in book.get("bids", [])]
         if not asks or not bids:
@@ -273,6 +273,11 @@ class Bot:
         ask = min(asks)[0]
         if ask - max(bids) > CFG["max_spread"] + 1e-9:
             return "for stort spread"
+        if not CFG["min_price"] <= ask <= CFG["max_price"]:
+            return "pris for høj eller lav"
+        asks = [x for x in asks if x[0] <= CFG["max_price"]]
+        # Runde 1: markedets pris ramte bedre end modellen, så de to vejes sammen.
+        p = CFG["model_weight"] * raw + (1 - CFG["model_weight"]) * (ask + max(bids)) / 2
         cost = ask + m.fee_per_share(ask, mk["rate"], mk["exp"])
         if p - cost < CFG["min_edge"]:
             return "for lille fordel"
@@ -283,7 +288,7 @@ class Bot:
         if shares < mk["min"]:
             return "under minimum eller risikoloft"
         self.acc.buy(slug=slug, coin=coin, side=side, shares=shares, price=paid / shares, fee=fees,
-                     cost=paid + fees, p=p, t=t, end=start + STEP)
+                     cost=paid + fees, p=p, p_raw=raw, t=t, end=start + STEP)
         self.log("KØB", coin, side, f"{shares:.1f} stk à {paid / shares:.3f}, model {p:.3f}")
         return None
 
