@@ -130,9 +130,9 @@ def test_whole_trade_from_cascade_to_settlement(tmp_path, monkeypatch):
     assert asyncio.run(b.hunt("BTC", start)) is None
     pos = b.acc.s["open"][0]
     assert pos["side"] == "down" and 5 <= pos["cost"] <= 20.0001
-    assert b.acc.s["cash"] == pytest.approx(1000 - pos["cost"])
+    assert b.acc.s["cash"] == pytest.approx(CFG["start_usd"] - pos["cost"])
     b.acc.s = json.loads((tmp_path / "state.json").read_text())  # genstart
     pos = b.acc.s["open"][0]
     b.acc.settle(pos, "down")
-    assert b.acc.s["cash"] == pytest.approx(1000 - pos["cost"] + pos["shares"])
+    assert b.acc.s["cash"] == pytest.approx(CFG["start_usd"] - pos["cost"] + pos["shares"])
     assert "1 (1 vundet)" in bot.status(b.acc.s, {"OKX": "forbundet"})

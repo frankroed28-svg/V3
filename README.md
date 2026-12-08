@@ -1,6 +1,6 @@
 # v3 Liquidation Hunter
 
-**Kun papirpenge.** Ingen wallet, ingen nøgler og ingen kode, der kan sende en ordre. Starter med $1.000.
+**Kun papirpenge.** Ingen wallet, ingen nøgler og ingen kode, der kan sende en ordre. Starter med $500.
 
 Se resultatet i [data/STATUS.md](data/STATUS.md). Det opdateres cirka hvert 5. minut.
 
