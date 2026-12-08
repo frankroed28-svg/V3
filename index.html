@@ -7,7 +7,7 @@
 <title>v3 Liquidation Hunter</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='9' y='2' width='14' height='28' rx='3' fill='%23f2e8d0' transform='rotate(16 16 16)'/%3E%3C/svg%3E">
 <style>
-:root{--bg:#030509;--pane:#070b12;--line:#1c2738;--ink:#e9eef7;--dim:#93a1b8;--good:#2fe39a;--bad:#ff4d6a;--warn:#ffc53d;--BTC:#d98a1f;--ETH:#3f86f0;--SOL:#e0559f;--XRP:#16a0a8;--DOGE:#b9b4e8}
+:root{--bg:#030509;--pane:#070b12;--line:#1c2738;--ink:#e9eef7;--dim:#93a1b8;--good:#2fe39a;--bad:#ff4d6a;--warn:#ffc53d;--BTC:#d98a1f;--ETH:#3f86f0;--SOL:#e0559f;--XRP:#16a0a8;--DOGE:#b9b4e8;--HYPE:#8fae3a;--BNB:#8a6cf0}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:12px/1.4 "JetBrains Mono","Roboto Mono",ui-monospace,Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}
 main{max-width:1500px;margin:auto;padding:6px}
@@ -27,11 +27,11 @@ h1{font-size:15px;margin:0;letter-spacing:-.02em}h1 i{font-style:normal;color:va
 .full{grid-column:1/-1}.big{font-size:27px;font-weight:800;line-height:1.15;letter-spacing:-.05em}.big.g{text-shadow:0 0 18px #2fe39a66}.big.r{text-shadow:0 0 18px #ff4d6a66}
 .kv{display:flex;justify-content:space-between;width:100%}
 .p svg{display:block;width:100%}.grow{flex:1;width:100%;min-height:54px}
-#hero{padding:0;height:330px;background:radial-gradient(circle at 50% 50%,#101a2e,#05080e 68%)}#hero canvas{position:absolute;inset:0;width:100%;height:100%}
+#hero{padding:0;height:384px;background:radial-gradient(circle at 50% 50%,#101a2e,#05080e 68%)}#hero canvas{position:absolute;inset:0;width:100%;height:100%}
 #hero .h{position:relative;padding:7px 8px}.c{position:absolute;line-height:1.3}.c b{display:block}.c b:before{content:"";display:inline-block;width:8px;height:8px;margin-right:5px;background:var(--k)}
 .lad{display:grid;grid-template-columns:34px 34px 48px 1fr 68px;gap:8px;align-items:center;width:100%;padding:3px 0;border-top:1px solid #111a28}.lad>:last-child{text-align:right;font-weight:700}
 .sc{border-radius:2px;text-align:center;font-weight:800;color:#05080e;padding:2px 0}.tr{height:4px;background:#1a2436;position:relative}.tr i{position:absolute;left:0;top:0;bottom:0}.tr u{position:absolute;top:-3px;width:2px;height:10px;background:var(--ink)}
-.mx{display:grid;grid-template-columns:34px 1fr 1fr;gap:2px;width:100%;align-items:center}.mx i{font-style:normal;text-align:center;padding:5px 0;background:#101827}
+.mx{display:grid;grid-template-columns:34px 1fr 1fr;gap:2px;width:100%;align-items:center}.mx i{font-style:normal;text-align:center;padding:3px 0;background:#101827}
 .bar{display:grid;grid-template-columns:1fr auto;gap:0 6px;width:100%;margin-bottom:4px}.bar i{grid-column:1/-1;height:4px;background:var(--ETH);min-width:2px}
 .lg{display:grid;grid-template-columns:62px 66px 1fr;gap:6px;width:100%;padding:1px 0;white-space:nowrap;overflow:hidden}.lg span{overflow:hidden;text-overflow:ellipsis}
 dialog{width:min(620px,100%);max-width:none;max-height:88dvh;margin:auto auto 0;padding:14px 14px 24px;background:#0a0e16;color:var(--ink);border:1px solid #3f5678;border-radius:8px 8px 0 0;font-size:14px;overflow:auto}dialog::backdrop{background:#000b}
@@ -53,7 +53,7 @@ dialog button{font:inherit;color:var(--ink);background:#141d2c;border:1px solid 
 <button class="p" id="pW"><div class="h">Saldo<span class="dim" id="upd">henter</span></div><div class="big" id="pnl">–</div><div class="kv"><span class="dim">I alt</span><b id="bank">–</b></div><div class="kv"><span class="dim">Vundet</span><b id="won">–</b></div><div class="grow" id="spark"></div></button>
 <button class="p" id="pH"><div class="h">Tempo λ<span id="hs" class="dim">–</span></div><div class="grow" id="hk"></div><div class="dim" style="font-size:11px">Stiplet linje = kaskade</div></button>
 <button class="p full" id="hero"><canvas id="cv" aria-hidden="true"></canvas><div class="h">Likvidationer live<span id="live" class="dim">forbinder</span></div>
-<span class="c" id="cBTC" style="--k:var(--BTC);right:8px;bottom:8px;text-align:right"></span><span class="c" id="cETH" style="--k:var(--ETH);left:8px;bottom:8px"></span><span class="c" id="cSOL" style="--k:var(--SOL);left:8px;top:calc(50% - 24px)"></span><span class="c" id="cXRP" style="--k:var(--XRP);left:8px;top:34px"></span><span class="c" id="cDOGE" style="--k:var(--DOGE);right:8px;top:34px;text-align:right"></span></button>
+<span class="c" id="cBTC" style="--k:var(--BTC);right:8px;bottom:8px;text-align:right"></span><span class="c" id="cETH" style="--k:var(--ETH);left:50%;bottom:8px;transform:translateX(-50%);text-align:center"></span><span class="c" id="cSOL" style="--k:var(--SOL);left:8px;bottom:8px"></span><span class="c" id="cXRP" style="--k:var(--XRP);left:8px;top:calc(50% - 24px)"></span><span class="c" id="cDOGE" style="--k:var(--DOGE);left:8px;top:34px"></span><span class="c" id="cHYPE" style="--k:var(--HYPE);right:8px;top:34px;text-align:right"></span><span class="c" id="cBNB" style="--k:var(--BNB);right:8px;top:calc(50% - 24px);text-align:right"></span></button>
 <button class="p" id="pO"><div class="h">Ordrebog<span id="oc"></span></div><div class="grow" id="ga"></div></button>
 <button class="p" id="pM"><div class="h">Pr. mønt<span class="dim">vundet / $</span></div><div class="mx" id="mx"></div></button>
 <button class="p full" id="pT"><div class="h">Handler<span class="dim">bottens chance, streg = pris</span></div><div id="lad" style="width:100%"></div></button>
@@ -64,7 +64,7 @@ dialog button{font:inherit;color:var(--ink);background:#141d2c;border:1px solid 
 <dialog id="dlg" aria-labelledby="dt"><div class="top"><h2 id="dt"></h2><button id="dx">Luk</button></div><div id="db"></div></dialog>
 <script>
 'use strict';
-const COINS=['BTC','ETH','SOL','XRP','DOGE'],HEX={BTC:'#d98a1f',ETH:'#3f86f0',SOL:'#e0559f',XRP:'#16a0a8',DOGE:'#b9b4e8'},RAW='https://raw.githubusercontent.com/frankroed28-svg/V3/main/';
+const COINS=['BTC','ETH','SOL','XRP','DOGE','HYPE','BNB'],HEX={BTC:'#d98a1f',ETH:'#3f86f0',SOL:'#e0559f',XRP:'#16a0a8',DOGE:'#b9b4e8',HYPE:'#8fae3a',BNB:'#8a6cf0'},RAW='https://raw.githubusercontent.com/frankroed28-svg/V3/main/';
 // Samme formler som model.py. config.json fra repoet overskriver tallene her.
 let cfg={hawkes_alpha:.06,hawkes_beta:.1,cascade_multiple:5,cascade_min_rise:.1,ofi_smooth_sec:2,ofi_min:.3,min_edge:.025,start_usd:1000},bot=null,sel='BTC',open=null;
 const $=i=>document.getElementById(i),now=()=>Date.now()/1e3;
@@ -152,8 +152,8 @@ document.querySelectorAll('.p').forEach(p=>p.onclick=()=>{open=p.id;$('dt').text
 $('dx').onclick=()=>$('dlg').close();$('dlg').onclose=()=>open=null;$('dlg').onclick=e=>{if(e.target===$('dlg')&&e.clientY<$('dlg').getBoundingClientRect().top)$('dlg').close()};
 
 // ---------- ringen ----------
-const cv=$('cv'),cx=cv.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches,K=184,M=36,TAU=Math.PI*2;let vis=true,lastF=0;
-const strands=Array.from({length:K},(_,k)=>({u:k/K*TAU,c:COINS[Math.floor(k/K*COINS.length)],j:Math.random()*TAU,r:.88+Math.random()*.2}));
+const cv=$('cv'),cx=cv.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches,K=210,M=36,TAU=Math.PI*2,OFF=.2244;let vis=true,lastF=0;
+const strands=Array.from({length:K},(_,k)=>({u:k/K*TAU+OFF,c:COINS[Math.floor(k/K*COINS.length)],j:Math.random()*TAU,r:.88+Math.random()*.2}));
 new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(cv);
 function frame(ts){requestAnimationFrame(frame);if(document.hidden||!vis||open||ts-lastF<(still?1000:33))return;lastF=ts;
   const dpr=Math.min(2,devicePixelRatio||1),W=cv.clientWidth,H=cv.clientHeight;if(cv.width!==Math.round(W*dpr)||cv.height!==Math.round(H*dpr)){cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr)}
@@ -167,7 +167,7 @@ function frame(ts){requestAnimationFrame(frame);if(document.hidden||!vis||open||
   for(const k in B){const c=k.slice(0,-1),l=+k.slice(-1);cx.strokeStyle=HEX[c];cx.globalAlpha=Math.min(1,[.26,.42,.62][l]+ht[c]*.3);cx.lineWidth=.7+ht[c]*.3;cx.stroke(B[k])}
   cx.globalAlpha=.75;cx.fillStyle='#dfe9ff';for(const[p]of D)cx.fillRect(p[0]-.7,p[1]-.7,1.4,1.4);
   sparks=sparks.filter(s=>ts-s.t0<2600);
-  for(const s of sparks){const g=(ts-s.t0)/2600,i=COINS.indexOf(s.c),u=(i+.2+s.a*.6)/COINS.length*TAU,e=P(u,0,1),A=u+sp,x0=W/2+Math.cos(A)*W*.75,y0=H/2+Math.sin(A)*H*.75,mx=(x0+e[0])/2+60*(s.a-.5),my=(y0+e[1])/2-50;
+  for(const s of sparks){const g=(ts-s.t0)/2600,i=COINS.indexOf(s.c),u=(i+.2+s.a*.6)/COINS.length*TAU+OFF,e=P(u,0,1),A=u+sp,x0=W/2+Math.cos(A)*W*.75,y0=H/2+Math.sin(A)*H*.75,mx=(x0+e[0])/2+60*(s.a-.5),my=(y0+e[1])/2-50;
     const f=Math.min(1,g*2.6);cx.strokeStyle=cx.fillStyle=s.push>0?'#2fe39a':s.push<0?'#ff4d6a':'#93a1b8';cx.globalAlpha=1-g;cx.lineWidth=2;cx.beginPath();let x,y;for(let j=0;j<=20;j++){const q=j/20*f;x=(1-q)**2*x0+2*q*(1-q)*mx+q*q*e[0];y=(1-q)**2*y0+2*q*(1-q)*my+q*q*e[1];j?cx.lineTo(x,y):cx.moveTo(x,y)}cx.stroke();cx.beginPath();cx.arc(x,y,f<1?3:3+(g-.38)*34,0,TAU);f<1?cx.fill():cx.stroke()}
   cx.globalAlpha=1}
 requestAnimationFrame(frame);
