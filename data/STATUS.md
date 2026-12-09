@@ -1,17 +1,17 @@
 # v3 Liquidation Hunter (papirpenge)
 
-Opdateret 09/12 23:46. Kører. Startet 08/12 12:37.
+Opdateret 09/12 23:51. Kører. Startet 08/12 12:37.
 
 | | |
 |---|---|
-| **Saldo** | **$399.69** |
-| Resultat | $-100.31 |
-| Afgjorte handler | 79 (46 vundet) |
-| Åbne handler | 1 |
+| **Saldo** | **$391.69** |
+| Resultat | $-108.31 |
+| Afgjorte handler | 80 (46 vundet) |
+| Åbne handler | 0 |
 | Betalt i gebyr | $6.03 |
-| Kaskader set | 2128 |
+| Kaskader set | 2134 |
 
-Modellen ventede 70% vundne. Det blev 58%.
+Modellen ventede 70% vundne. Det blev 57%.
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -19,6 +19,7 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Tid | Mønt | Gæt | Pris | Resultat |
 |---|---|---|---|---|
+| 09/12 23:40 | BTC | op | 73¢ | $-7.99 |
 | 09/12 23:17 | ETH | op | 64¢ | $+4.49 |
 | 09/12 23:11 | BTC | op | 83¢ | $-8.07 |
 | 09/12 23:01 | BTC | op | 45¢ | $+9.10 |
@@ -38,16 +39,15 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | 09/12 12:22 | ETH | ned | 85¢ | $-8.62 |
 | 09/12 11:50 | ETH | ned | 62¢ | $-8.79 |
 | 09/12 10:45 | BTC | ned | 70¢ | $+3.55 |
-| 09/12 10:07 | ETH | op | 37¢ | $-7.59 |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 6824 |
-| Bybit | forbundet | 5839 |
-| Gate | forbundet | 5054 |
-| OKX | forbundet | 6490 |
+| Binance | forbundet | 6855 |
+| Bybit | forbundet | 5888 |
+| Gate | forbundet | 5080 |
+| OKX | forbundet | 6510 |
 
 ## Markeder på Polymarket
 
@@ -67,9 +67,9 @@ Tjek under kaskader, cirka ét i sekundet.
 
 | Grund | Tjek |
 |---|---|
-| ordrebog uklar | 13056 |
-| tom ordrebog | 839 |
-| pris for høj eller lav | 661 |
+| ordrebog uklar | 13184 |
+| tom ordrebog | 842 |
+| pris for høj eller lav | 670 |
 | for lille fordel | 166 |
 | for stort spread | 48 |
 | varmer op | 28 |
