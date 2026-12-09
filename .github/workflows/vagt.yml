@@ -1,0 +1,47 @@
+name: v3 vagt
+
+# Hvert 15. minut: starter botten, hvis den ikke kører, og genstarter den,
+# hvis den har kørt uden at skrive i over 30 minutter.
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: v3-vagt
+  cancel-in-progress: false
+
+jobs:
+  tjek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - run: |
+          run=$(gh run list -w v3.yml --limit 20 --json databaseId,status \
+                --jq '[.[]|select(.status!="completed")][0].databaseId // empty')
+          if [ -z "$run" ]; then
+            echo "Botten kører ikke. Starter den."
+            gh workflow run v3.yml --ref main
+            exit 0
+          fi
+          updated=$(curl -sf "https://raw.githubusercontent.com/$GH_REPO/main/data/state.json" | jq -r '.updated // 0' || echo 0)
+          started=$(gh run view "$run" --json createdAt --jq '.createdAt|fromdateiso8601')
+          now=$(date +%s)
+          newest=$(( updated > started ? updated : started ))
+          echo "Kørsel $run. Sidst skrevet for $(( (now - ${updated%.*}) / 60 )) min. siden."
+          if [ $(( now - ${newest%.*} )) -gt 1800 ]; then
+            echo "Botten er gået i stå. Genstarter."
+            gh run cancel "$run"
+            for i in $(seq 30); do
+              [ "$(gh run view "$run" --json status --jq .status)" = completed ] && break
+              sleep 5
+            done
+            gh workflow run v3.yml --ref main
+          fi

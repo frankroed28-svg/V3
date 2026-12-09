@@ -26,6 +26,6 @@ Indsatsen er kvart Kelly, højst 2 % af saldoen pr. handel og 5 % i alt.
 
 ## Start og stop
 
-- **Start:** ret en linje i `START`. En kørsel varer cirka 23 timer. Saldoen fortsætter.
-- **Stop:** åbn Actions, vælg kørslen og tryk *Cancel workflow*.
+- **Start:** sker af sig selv. En vagt tjekker hvert 15. minut og starter botten igen, hvis den er stoppet eller gået i stå. Saldoen fortsætter.
+- **Stop:** åbn Actions, vælg "v3 vagt", tryk ... og *Disable workflow*. Stop derefter kørslen af "v3 liquidation hunter" med *Cancel workflow*.
 - **Nulstil:** slet `data/state.json`, mens botten er stoppet.
