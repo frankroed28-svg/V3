@@ -1,17 +1,17 @@
 # v3 Liquidation Hunter (papirpenge)
 
-Opdateret 09/12 03:42. Kører. Startet 08/12 12:37.
+Opdateret 09/12 03:47. Kører. Startet 08/12 12:37.
 
 | | |
 |---|---|
-| **Saldo** | **$459.17** |
-| Resultat | $-40.83 |
-| Afgjorte handler | 42 (26 vundet) |
-| Åbne handler | 2 |
-| Betalt i gebyr | $3.21 |
-| Kaskader set | 1072 |
+| **Saldo** | **$464.13** |
+| Resultat | $-35.87 |
+| Afgjorte handler | 44 (28 vundet) |
+| Åbne handler | 1 |
+| Betalt i gebyr | $3.25 |
+| Kaskader set | 1088 |
 
-Modellen ventede 70% vundne. Det blev 62%.
+Modellen ventede 70% vundne. Det blev 64%.
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -19,6 +19,8 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Tid | Mønt | Gæt | Pris | Resultat |
 |---|---|---|---|---|
+| 09/12 03:37 | BTC | ned | 73¢ | $+1.62 |
+| 09/12 03:37 | ETH | ned | 73¢ | $+3.34 |
 | 09/12 03:30 | BTC | ned | 77¢ | $+2.58 |
 | 09/12 03:31 | ETH | ned | 85¢ | $+1.59 |
 | 09/12 02:50 | BTC | op | 84¢ | $+1.65 |
@@ -37,17 +39,15 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | 08/12 21:45 | BTC | ned | 82¢ | $+2.10 |
 | 08/12 21:22 | BTC | op | 60¢ | $-3.06 |
 | 08/12 19:43 | ETH | ned | 74¢ | $-10.01 |
-| 08/12 19:06 | BNB | op | 75¢ | $+1.49 |
-| 08/12 19:06 | BTC | op | 79¢ | $+2.48 |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 3047 |
-| Bybit | forbundet | 2274 |
-| Gate | forbundet | 2023 |
-| OKX | forbundet | 2871 |
+| Binance | forbundet | 3081 |
+| Bybit | forbundet | 2288 |
+| Gate | forbundet | 2036 |
+| OKX | forbundet | 2891 |
 
 ## Markeder på Polymarket
 
@@ -67,10 +67,10 @@ Tjek under kaskader, cirka ét i sekundet.
 
 | Grund | Tjek |
 |---|---|
-| ordrebog uklar | 5990 |
-| tom ordrebog | 380 |
-| pris for høj eller lav | 227 |
+| ordrebog uklar | 6073 |
+| tom ordrebog | 384 |
+| pris for høj eller lav | 230 |
 | for lille fordel | 67 |
 | varmer op | 26 |
-| for stort spread | 23 |
+| for stort spread | 24 |
 | under minimum eller risikoloft | 6 |
