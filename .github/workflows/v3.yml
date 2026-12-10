@@ -36,3 +36,14 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python bot.py --seconds 20700 --commit
+
+  # Starter næste runde, når denne er slut. Stopper ikke, medmindre kørslen annulleres.
+  igen:
+    needs: jagt
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}"}
+        run: gh api -X POST "repos/$GH_REPO/actions/workflows/v3.yml/dispatches" -f ref=main

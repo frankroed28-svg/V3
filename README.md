@@ -26,6 +26,6 @@ Indsatsen er kvart Kelly, højst 2 % af saldoen pr. handel og 5 % i alt.
 
 ## Start og stop
 
-- **Start:** sker af sig selv. En vagt tjekker hvert 15. minut og starter botten igen, hvis den er stoppet eller gået i stå. Saldoen fortsætter.
-- **Stop:** åbn Actions, vælg "v3 vagt", tryk ... og *Disable workflow*. Stop derefter kørslen af "v3 liquidation hunter" med *Cancel workflow*.
+- **Start:** sker af sig selv. Når en runde slutter, starter botten den næste. En vagt tjekker desuden, om den er gået i stå. Saldoen fortsætter.
+- **Stop:** åbn Actions, vælg "v3 vagt", tryk ... og *Disable workflow*. Stop derefter kørslen af "v3 liquidation hunter" med *Cancel workflow*, så starter den ikke igen.
 - **Nulstil:** slet `data/state.json`, mens botten er stoppet.
