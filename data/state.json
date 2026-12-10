@@ -1575,12 +1575,12 @@
   "for stort spread": 54
  },
  "liqs": {
-  "Binance": 7998,
-  "OKX": 7971,
+  "Binance": 8001,
+  "OKX": 7978,
   "Gate": 5683,
   "Bybit": 6557
  },
- "updated": 1796879999.99116,
+ "updated": 1796880301.97846,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
@@ -1589,8 +1589,8 @@
   "OKX": "forbundet"
  },
  "mu": {
-  "BTC": 0.01429917163887666,
-  "ETH": 0.0031542290379874987,
+  "BTC": 0.012884520175197676,
+  "ETH": 0.0034479701877289555,
   "SOL": 0.002,
   "XRP": 0.002,
   "DOGE": 0.002,
