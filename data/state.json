@@ -1565,19 +1565,19 @@
   "Gate": 5663,
   "Bybit": 6544
  },
- "updated": 1796878086.0829675,
- "running": false,
+ "updated": 1796878188.3406126,
+ "running": true,
  "feeds": {
   "Binance": "forbundet",
   "Bybit": "forbundet",
-  "OKX": "forbundet",
-  "Gate": "forbundet"
+  "Gate": "forbundet",
+  "OKX": "forbundet"
  },
  "mu": {
-  "BTC": 0.019444444444444445,
-  "ETH": 0.008555555555555556,
-  "SOL": 0.0022222222222222222,
-  "XRP": 0.0034444444444444444,
+  "BTC": 0.002,
+  "ETH": 0.002,
+  "SOL": 0.002,
+  "XRP": 0.002,
   "DOGE": 0.002,
   "HYPE": 0.002,
   "BNB": 0.002
