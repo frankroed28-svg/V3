@@ -255,6 +255,9 @@ class Bot:
     async def hunt(self, coin, start):
         """Kaldes kun under en kaskade. Returnerer grunden, hvis der ikke handles."""
         slug = f"{coin.lower()}-updown-5m-{start}"
+        lo, hi = CFG["pause_hours"]
+        if lo <= datetime.fromtimestamp(time.time(), DK).hour < hi:
+            return "aftenpause"  # runde 2: tabte hver aften kl. 18-24
         est = self.estimate(coin, start, time.time())
         if isinstance(est, str):
             return est
@@ -276,6 +279,8 @@ class Bot:
         ask = min(asks)[0]
         if ask - max(bids) > CFG["max_spread"] + 1e-9:
             return "for stort spread"
+        if raw - ask < CFG["min_model_gap"]:
+            return "for lille uenighed med markedet"
         if not CFG["min_price"] <= ask <= CFG["max_price"]:
             return "pris for høj eller lav"
         asks = [x for x in asks if x[0] <= CFG["max_price"]]

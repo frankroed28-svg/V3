@@ -127,6 +127,13 @@ def test_whole_trade_from_cascade_to_settlement(tmp_path, monkeypatch):
             return {"asks": [{"price": ".50", "size": "500"}], "bids": [{"price": ".49", "size": "500"}]}
         return [raw_market(closed="closed" in q, outcomePrices='["0","1"]')]
     monkeypatch.setattr(bot, "fetch", fake)
+    h = bot.datetime.fromtimestamp(now, bot.DK).hour
+    monkeypatch.setitem(bot.CFG, "pause_hours", [h, h + 1])
+    assert asyncio.run(b.hunt("BTC", start)) == "aftenpause"
+    monkeypatch.setitem(bot.CFG, "pause_hours", [18, 24])
+    monkeypatch.setitem(bot.CFG, "min_model_gap", .99)
+    assert asyncio.run(b.hunt("BTC", start)) == "for lille uenighed med markedet"
+    monkeypatch.setitem(bot.CFG, "min_model_gap", .10)
     monkeypatch.setitem(bot.CFG, "max_price", .45)
     assert asyncio.run(b.hunt("BTC", start)) == "pris for høj eller lav"
     monkeypatch.setitem(bot.CFG, "max_price", .85)
