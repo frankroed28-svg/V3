@@ -1,6 +1,6 @@
 # v3 Liquidation Hunter (papirpenge)
 
-Opdateret 11/12 05:33. Kører. Startet 08/12 12:37.
+Opdateret 11/12 05:38. Kører. Startet 08/12 12:37.
 
 | | |
 |---|---|
