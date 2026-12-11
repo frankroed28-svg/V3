@@ -1,53 +1,26 @@
 # v3 Liquidation Hunter (papirpenge)
 
-Opdateret 11/12 22:29. Kører. Startet 08/12 12:37.
+Opdateret 11/12 22:31. Kører. Startet 11/12 22:30.
 
 | | |
 |---|---|
-| **Saldo** | **$377.08** |
-| Resultat | $-122.92 |
-| Afgjorte handler | 215 (132 vundet) |
+| **Saldo** | **$500.00** |
+| Resultat | $+0.00 |
+| Afgjorte handler | 0 (0 vundet) |
 | Åbne handler | 0 |
-| Betalt i gebyr | $15.88 |
-| Kaskader set | 5456 |
-
-Modellen ventede 69% vundne. Det blev 61%.
+| Betalt i gebyr | $0.00 |
+| Kaskader set | 3 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
-
-## Seneste handler
-
-| Tid | Mønt | Gæt | Pris | Resultat |
-|---|---|---|---|---|
-| 11/12 22:05 | BTC | op | 62¢ | $+4.34 |
-| 11/12 21:41 | ETH | op | 46¢ | $-6.46 |
-| 11/12 21:22 | ETH | ned | 61¢ | $+2.45 |
-| 11/12 21:20 | BTC | ned | 77¢ | $-7.65 |
-| 11/12 21:15 | BTC | ned | 78¢ | $+2.04 |
-| 11/12 21:10 | BTC | ned | 78¢ | $+2.01 |
-| 11/12 21:05 | BTC | op | 60¢ | $+4.71 |
-| 11/12 21:03 | BTC | op | 83¢ | $-7.83 |
-| 11/12 20:55 | BTC | ned | 71¢ | $-7.83 |
-| 11/12 20:46 | BTC | op | 85¢ | $+0.84 |
-| 11/12 20:26 | BTC | ned | 67¢ | $-7.97 |
-| 11/12 20:15 | SOL | ned | 85¢ | $+1.39 |
-| 11/12 20:06 | ETH | ned | 41¢ | $-8.10 |
-| 11/12 19:41 | ETH | ned | 66¢ | $-8.27 |
-| 11/12 17:45 | BTC | ned | 81¢ | $+0.91 |
-| 11/12 17:45 | XRP | ned | 83¢ | $+1.66 |
-| 11/12 17:45 | ETH | ned | 82¢ | $+1.78 |
-| 11/12 16:56 | ETH | op | 75¢ | $-8.35 |
-| 11/12 16:00 | ETH | ned | 65¢ | $-8.42 |
-| 11/12 15:56 | BNB | ned | 81¢ | $+1.13 |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 16074 |
-| Bybit | forbundet | 13420 |
-| Gate | forbundet | 11529 |
-| OKX | forbundet | 16188 |
+| Binance | forbundet | 0 |
+| Bybit | forbundet | 0 |
+| Gate | forbundet | 0 |
+| OKX | forbundet | 14 |
 
 ## Markeder på Polymarket
 
@@ -67,10 +40,4 @@ Tjek under kaskader, cirka ét i sekundet.
 
 | Grund | Tjek |
 |---|---|
-| ordrebog uklar | 32748 |
-| tom ordrebog | 1892 |
-| pris for høj eller lav | 1829 |
-| for lille fordel | 410 |
-| for stort spread | 107 |
-| varmer op | 45 |
-| under minimum eller risikoloft | 13 |
+| aftenpause | 3 |
