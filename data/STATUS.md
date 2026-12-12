@@ -1,6 +1,6 @@
 # v3 Liquidation Hunter (papirpenge)
 
-Opdateret 12/12 07:58. Kører. Startet 11/12 22:30.
+Opdateret 12/12 08:03. Kører. Startet 11/12 22:30.
 
 | | |
 |---|---|
@@ -31,7 +31,7 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | Binance | forbundet | 631 |
 | Bybit | forbundet | 637 |
 | Gate | forbundet | 483 |
-| OKX | forbundet | 1084 |
+| OKX | forbundet | 1087 |
 
 ## Markeder på Polymarket
 
