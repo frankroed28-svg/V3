@@ -1,14 +1,14 @@
 # v3 Forsinkelse, sidste minut af 5-minutters runder (papirpenge)
 
-Opdateret 12/12 22:07. Kører. Startet 12/12 10:04.
+Opdateret 12/12 22:12. Kører. Startet 12/12 10:04.
 
 | | |
 |---|---|
 | **Saldo** | **$512.29** |
 | Resultat | $+12.29 |
 | Afgjorte handler | 21 (15 vundet) |
-| Åbne handler | 0 |
-| Betalt i gebyr | $1.22 |
+| Åbne handler | 1 |
+| Betalt i gebyr | $1.25 |
 | Kaskader set | 363 |
 
 Modellen ventede 84% vundne. Det blev 71%.
@@ -67,7 +67,7 @@ Tjek under kaskader, cirka ét i sekundet.
 
 | Grund | Tjek |
 |---|---|
-| markedet var med | 39612 |
-| ikke afgjort nok | 10774 |
-| gammel pris | 2655 |
+| markedet var med | 39767 |
+| ikke afgjort nok | 10939 |
+| gammel pris | 2680 |
 | varmer op | 1454 |
