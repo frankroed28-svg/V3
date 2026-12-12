@@ -27,9 +27,9 @@
   "pris for h\u00f8j eller lav": 3
  },
  "liqs": {
-  "Gate": 273,
-  "Binance": 328,
-  "OKX": 498,
+  "Gate": 275,
+  "Binance": 330,
+  "OKX": 501,
   "Bybit": 270
  },
  "cascade_log": [
@@ -223,7 +223,7 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797082552.4783905,
+ "updated": 1797082855.2098012,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
@@ -232,9 +232,9 @@
   "Gate": "forbundet"
  },
  "mu": {
-  "BTC": 0.03211111111111111,
-  "ETH": 0.01688888888888889,
-  "SOL": 0.0022222222222222222,
+  "BTC": 0.029333333333333336,
+  "ETH": 0.015222222222222224,
+  "SOL": 0.002,
   "XRP": 0.002444444444444445,
   "DOGE": 0.002,
   "HYPE": 0.002,
