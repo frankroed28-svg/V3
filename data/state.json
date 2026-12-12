@@ -28,10 +28,10 @@
   "for stort spread": 1
  },
  "liqs": {
-  "OKX": 603,
-  "Binance": 363,
-  "Gate": 330,
-  "Bybit": 480
+  "OKX": 607,
+  "Binance": 367,
+  "Gate": 331,
+  "Bybit": 481
  },
  "cascade_log": [
   {
@@ -224,7 +224,7 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797039192.218508,
+ "updated": 1797039494.0298512,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
@@ -233,9 +233,9 @@
   "Gate": "forbundet"
  },
  "mu": {
-  "BTC": 0.044222222222222225,
+  "BTC": 0.04455555555555556,
   "ETH": 0.014333333333333335,
-  "SOL": 0.0057777777777777775,
+  "SOL": 0.005666666666666667,
   "XRP": 0.002,
   "DOGE": 0.002,
   "HYPE": 0.002,
