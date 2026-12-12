@@ -1,0 +1,38 @@
+{
+ "cash": 500.0,
+ "open": [],
+ "closed": [],
+ "since": 1797066273.1968749,
+ "cascades": 0,
+ "skips": {
+  "gammel pris": 8,
+  "varmer op": 146
+ },
+ "liqs": {},
+ "markets": {
+  "BTC": "\u00e5bent",
+  "ETH": "\u00e5bent",
+  "SOL": "\u00e5bent",
+  "XRP": "\u00e5bent",
+  "DOGE": "\u00e5bent",
+  "HYPE": "\u00e5bent",
+  "BNB": "\u00e5bent"
+ },
+ "updated": 1797066363.6909418,
+ "running": true,
+ "feeds": {
+  "Binance": "forbundet",
+  "Bybit": "forbundet",
+  "OKX": "forbundet",
+  "Gate": "forbundet"
+ },
+ "mu": {
+  "BTC": 0.002,
+  "ETH": 0.002,
+  "SOL": 0.002,
+  "XRP": 0.002,
+  "DOGE": 0.002,
+  "HYPE": 0.002,
+  "BNB": 0.002
+ }
+}
