@@ -1,0 +1,11 @@
+{
+  "_note": "Kun forskellen fra config.json. Køber 5-60 sekunder før slut, ingen kaskade eller aftenpause.",
+  "entry_min_left": 5,
+  "entry_max_left": 60,
+  "lag_min_p": 0.75,
+  "min_edge": 0.04,
+  "min_price": 0.05,
+  "max_price": 0.95,
+  "basis_bp": 3,
+  "pause_hours": [0, 0]
+}

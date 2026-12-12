@@ -156,3 +156,33 @@ def test_15_minute_mode_is_separate():
     out = subprocess.run([sys.executable, "-c", code], cwd=Path(__file__).parent, env=env,
                          capture_output=True, text=True, check=True).stdout.split()
     assert out == ["15m", "900", "data15", "300"]
+
+
+def test_lag_mode_buys_only_when_market_lags(tmp_path, monkeypatch):
+    b = make_bot(tmp_path, monkeypatch)
+    start = 1_800_000_000
+    now = start + 270.0  # 30 sekunder tilbage
+    monkeypatch.setattr(bot.time, "time", lambda: now)
+    monkeypatch.setitem(bot.CFG, "latency_sec", 0)
+    for k, v in {"lag_min_p": .75, "min_edge": .04, "max_price": .95, "basis_bp": 3}.items():
+        monkeypatch.setitem(bot.CFG, k, v)
+    a, rnd = b.a["BTC"], random.Random(3)
+    for s in range(int(now) - 700, int(now)):  # roligt, men prisen ligger 0,2 % over start
+        a.prices.add(s, (50000 if s < start else 50100) * (1 + rnd.gauss(0, 2e-5)))
+    a.mid, a.mid_t = 50100.0, now
+    ask = {"v": ".80"}
+
+    def fake(url, **q):
+        if url == bot.CLOB:
+            assert q["token_id"] == "u"
+            return {"asks": [{"price": ask["v"], "size": "500"}], "bids": []}
+        return [raw_market()]
+    monkeypatch.setattr(bot, "fetch", fake)
+    ask["v"] = ".97"  # markedet har allerede fulgt med
+    assert asyncio.run(b.snipe("BTC", start)) == "markedet var med"
+    ask["v"] = ".80"
+    assert asyncio.run(b.snipe("BTC", start)) is None
+    pos = b.acc.s["open"][0]
+    assert pos["side"] == "up" and pos["p"] > .9 and pos["price"] == pytest.approx(.80)
+    a.mid = 50000.5  # helt lige: ingen handel
+    assert asyncio.run(b.snipe("ETH", start)) in ("varmer op", "gammel pris")

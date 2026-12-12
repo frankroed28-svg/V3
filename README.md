@@ -33,3 +33,7 @@ Indsatsen er kvart Kelly, højst 2 % af saldoen pr. handel og 5 % i alt.
 ## 15-minutters forsøg
 
 Kører ved siden af med egne $500 og egen saldo i `data15`. Samme regler, men den køber kun i rundens sidste 5 minutter. Se [data15/STATUS.md](data15/STATUS.md). Start igen ved at rette `START15`.
+
+## Forsinkelses-forsøg
+
+Kører ved siden af med egne $500 i `datalag`. Den jagter ikke kaskader. I de sidste 5-60 sekunder af en 5-minutters runde regner den ud, hvor sikkert udfaldet er ud fra gennemsnitsprisen indtil nu. Er den mindst 75 % sikker, og er Polymarkets pris mindst 4 cent lavere efter gebyr, køber den. Papirhandler er her ekstra venlige, for i virkeligheden er andre bots ofte hurtigere. Se [datalag/STATUS.md](datalag/STATUS.md).

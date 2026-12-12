@@ -25,7 +25,7 @@ jobs:
       GH_REPO: ${{ github.repository }}
     steps:
       - run: |
-          for pair in v3.yml:data v3-15m.yml:data15; do
+          for pair in v3.yml:data v3-15m.yml:data15 v3-lag.yml:datalag; do
             wf=${pair%%:*}; dir=${pair##*:}
             run=$(gh run list -w "$wf" --limit 20 --json databaseId,status \
                   --jq '[.[]|select(.status!="completed")][0].databaseId // empty')

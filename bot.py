@@ -16,16 +16,23 @@ from zoneinfo import ZoneInfo
 import model as m
 
 ROOT = Path(__file__).parent
-# V3_MODE=15m kører 15-minutters forsøget med egen saldo i data15. Standard er 5m.
-TF = os.environ.get("V3_MODE", "5m")
-DATA = ROOT / ("data" if TF == "5m" else "data" + TF.removesuffix("m"))
+# V3_MODE vælger forsøg, hvert med egen saldo:
+#   5m  = kaskade-jagt på 5-minutters runder (data)
+#   15m = kaskade-jagt på 15-minutters runder (data15)
+#   lag = forsinkelse: køb i sidste minut, når Polymarket ikke har fulgt med (datalag)
+MODE = os.environ.get("V3_MODE", "5m")
+TF = "5m" if MODE == "lag" else MODE
+SUFFIX = {"5m": "", "15m": "15", "lag": "lag"}[MODE]
+DATA = ROOT / ("data" + SUFFIX)
 CFG = json.loads((ROOT / "config.json").read_text())
-if TF != "5m":
-    CFG.update(json.loads((ROOT / f"config{TF.removesuffix('m')}.json").read_text()))
+if SUFFIX:
+    CFG.update(json.loads((ROOT / f"config{SUFFIX}.json").read_text()))
 GAMMA = "https://gamma-api.polymarket.com/markets"
 CLOB = "https://clob.polymarket.com/book"
 STEP = {"5m": 300, "15m": 900}[TF]
 DK = ZoneInfo("Europe/Copenhagen")
+TITLE = {"5m": "Liquidation Hunter, 5-minutters runder", "15m": "Liquidation Hunter, 15-minutters runder",
+         "lag": "Forsinkelse, sidste minut af 5-minutters runder"}[MODE]
 
 
 def fetch(url, **params):
@@ -257,6 +264,48 @@ class Bot:
             self.markets[slug] = parse_market(rows[0])
         return self.markets[slug]
 
+    async def snipe(self, coin, start):
+        """Forsinkelse: i sidste minut er udfaldet ofte næsten givet af gennemsnitsprisen.
+        Køb kun, hvis Polymarkets pris endnu ikke har fulgt med."""
+        slug = f"{coin.lower()}-updown-{TF}-{start}"
+        a, t = self.a[coin], time.time()
+        left = start + STEP - t
+        if t - a.mid_t > 3:
+            return "gammel pris"
+        strike, sigma = a.prices.mean(start - 60, start), a.prices.sigma(t)
+        known = a.prices.mean(start + STEP - 60, t) if left < m.TWAP - 1 else None
+        if not strike or not sigma or (left < m.TWAP - 1 and known is None):
+            return "varmer op"
+        up = m.prob_up(a.mid, strike, left, sigma, known, 0.0, CFG["basis_bp"])
+        side, p = ("up", up) if up >= 0.5 else ("down", 1 - up)
+        if p < CFG["lag_min_p"]:
+            return "ikke afgjort nok"
+        mk = await self.market(slug)
+        if not mk["open"] or not mk["twap"]:
+            return "marked lukket"
+        await asyncio.sleep(CFG["latency_sec"])
+        book = await asyncio.to_thread(fetch, CLOB, token_id=mk[side])
+        t = time.time()
+        if start + STEP - t < CFG["entry_min_left"]:
+            return "for sent"
+        asks = [(float(x["price"]), float(x["size"])) for x in book.get("asks", [])
+                if float(x["price"]) <= CFG["max_price"]]
+        if not asks:
+            return "markedet var med"
+        ask = min(asks)[0]
+        cost = ask + m.fee_per_share(ask, mk["rate"], mk["exp"])
+        if p - cost < CFG["min_edge"]:
+            return "markedet var med"
+        room = CFG["max_exposure"] * self.acc.bank - self.acc.locked
+        budget = min(m.stake(p, cost, self.acc.bank, CFG), room, self.acc.s["cash"])
+        shares, paid, fees = m.walk(asks, budget, p, CFG["min_edge"], mk["rate"], mk["exp"])
+        if shares < mk["min"]:
+            return "under minimum eller risikoloft"
+        self.acc.buy(slug=slug, coin=coin, side=side, shares=shares, price=paid / shares, fee=fees,
+                     cost=paid + fees, p=p, p_raw=p, t=t, end=start + STEP)
+        self.log("KØB", coin, side, f"{shares:.1f} stk à {paid / shares:.3f}, model {p:.3f}")
+        return None
+
     async def hunt(self, coin, start):
         """Kaldes kun under en kaskade. Returnerer grunden, hvis der ikke handles."""
         slug = f"{coin.lower()}-updown-{TF}-{start}"
@@ -308,7 +357,7 @@ class Bot:
     async def try_hunt(self, coin, start):
         a = self.a[coin]
         try:
-            why = await self.hunt(coin, start)
+            why = await (self.snipe if MODE == "lag" else self.hunt)(coin, start)
         except Exception as e:
             why = "datafejl"
             self.log("hunt", coin, repr(e)[:200])
@@ -334,7 +383,7 @@ class Bot:
                         {"t": t, "coin": coin, "lam": lam, "ofi": a.ofi}])[-30:]
                     self.log("KASKADE", coin, f"lambda {lam:.3f} mu {mu:.3f} OFI {a.ofi:+.2f}")
                 a.in_cascade = hot
-                if (hot and not a.busy and CFG["entry_min_left"] < left < CFG["entry_max_left"]
+                if ((hot or MODE == "lag") and not a.busy and CFG["entry_min_left"] < left < CFG["entry_max_left"]
                         and not self.acc.has(f"{coin.lower()}-updown-{TF}-{start}")):
                     a.busy = True
                     job = asyncio.create_task(self.try_hunt(coin, start))
@@ -413,7 +462,7 @@ def status(s, feeds, running=True):
     def when(t):
         return datetime.fromtimestamp(t, DK).strftime("%d/%m %H:%M")
 
-    out = [f"# v3 Liquidation Hunter, {TF[:-1]}-minutters runder (papirpenge)", "",
+    out = [f"# v3 {TITLE} (papirpenge)", "",
            f"Opdateret {when(time.time())}. {'Kører.' if running else 'Session slut.'} Startet {when(s['since'])}.", "",
            "| | |", "|---|---|",
            f"| **Saldo** | **${bank:,.2f}** |",
@@ -449,7 +498,7 @@ def push(log):
         return subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True, timeout=60)
     try:
         git("add", DATA.name)
-        git("commit", "-m", f"v3 {TF}: papir-status " + datetime.now(DK).strftime("%d/%m %H:%M"))
+        git("commit", "-m", f"v3 {MODE}: papir-status " + datetime.now(DK).strftime("%d/%m %H:%M"))
         for _ in range(3):
             git("pull", "--rebase", "origin", "main")
             r = git("push", "origin", "HEAD:main")
