@@ -60,7 +60,7 @@
   "varmer op": 4
  },
  "liqs": {
-  "OKX": 1007,
+  "OKX": 1010,
   "Binance": 574,
   "Gate": 463,
   "Bybit": 622
@@ -256,7 +256,7 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797052662.9115825,
+ "updated": 1797052964.4856682,
  "running": true,
  "feeds": {
   "Bybit": "forbundet",
