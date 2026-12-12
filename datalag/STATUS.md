@@ -1,17 +1,17 @@
 # v3 Forsinkelse, sidste minut af 5-minutters runder (papirpenge)
 
-Opdateret 12/12 15:38. Kører. Startet 12/12 10:04.
+Opdateret 12/12 15:43. Kører. Startet 12/12 10:04.
 
 | | |
 |---|---|
-| **Saldo** | **$497.05** |
-| Resultat | $-2.95 |
-| Afgjorte handler | 9 (6 vundet) |
-| Åbne handler | 1 |
+| **Saldo** | **$500.32** |
+| Resultat | $+0.32 |
+| Afgjorte handler | 10 (7 vundet) |
+| Åbne handler | 0 |
 | Betalt i gebyr | $0.38 |
 | Kaskader set | 189 |
 
-Modellen ventede 87% vundne. Det blev 67%.
+Modellen ventede 87% vundne. Det blev 70%.
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -19,6 +19,7 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Tid | Mønt | Gæt | Pris | Resultat |
 |---|---|---|---|---|
+| 12/12 15:34 | HYPE | ned | 75¢ | $+3.27 |
 | 12/12 15:29 | BTC | op | 85¢ | $+1.66 |
 | 12/12 14:49 | HYPE | op | 91¢ | $-10.11 |
 | 12/12 14:39 | BNB | ned | 57¢ | $+7.41 |
@@ -56,7 +57,7 @@ Tjek under kaskader, cirka ét i sekundet.
 
 | Grund | Tjek |
 |---|---|
-| markedet var med | 18433 |
-| ikke afgjort nok | 4866 |
-| gammel pris | 1175 |
+| markedet var med | 18676 |
+| ikke afgjort nok | 5001 |
+| gammel pris | 1182 |
 | varmer op | 608 |
