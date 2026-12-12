@@ -5,6 +5,7 @@ Læser offentlige data. Der er ingen wallet, ingen nøgler og ingen kode, der ka
 import argparse
 import asyncio
 import json
+import os
 import subprocess
 import time
 from collections import Counter
@@ -15,11 +16,15 @@ from zoneinfo import ZoneInfo
 import model as m
 
 ROOT = Path(__file__).parent
-DATA = ROOT / "data"
+# V3_MODE=15m kører 15-minutters forsøget med egen saldo i data15. Standard er 5m.
+TF = os.environ.get("V3_MODE", "5m")
+DATA = ROOT / ("data" if TF == "5m" else "data" + TF.removesuffix("m"))
 CFG = json.loads((ROOT / "config.json").read_text())
+if TF != "5m":
+    CFG.update(json.loads((ROOT / f"config{TF.removesuffix('m')}.json").read_text()))
 GAMMA = "https://gamma-api.polymarket.com/markets"
 CLOB = "https://clob.polymarket.com/book"
-STEP = 300
+STEP = {"5m": 300, "15m": 900}[TF]
 DK = ZoneInfo("Europe/Copenhagen")
 
 
@@ -254,7 +259,7 @@ class Bot:
 
     async def hunt(self, coin, start):
         """Kaldes kun under en kaskade. Returnerer grunden, hvis der ikke handles."""
-        slug = f"{coin.lower()}-updown-5m-{start}"
+        slug = f"{coin.lower()}-updown-{TF}-{start}"
         lo, hi = CFG["pause_hours"]
         if lo <= datetime.fromtimestamp(time.time(), DK).hour < hi:
             return "aftenpause"  # runde 2: tabte hver aften kl. 18-24
@@ -330,7 +335,7 @@ class Bot:
                     self.log("KASKADE", coin, f"lambda {lam:.3f} mu {mu:.3f} OFI {a.ofi:+.2f}")
                 a.in_cascade = hot
                 if (hot and not a.busy and CFG["entry_min_left"] < left < CFG["entry_max_left"]
-                        and not self.acc.has(f"{coin.lower()}-updown-5m-{start}")):
+                        and not self.acc.has(f"{coin.lower()}-updown-{TF}-{start}")):
                     a.busy = True
                     job = asyncio.create_task(self.try_hunt(coin, start))
                     jobs.add(job)
@@ -366,7 +371,7 @@ class Bot:
         start, out = int(time.time()) // STEP * STEP, {}
         for c in self.a:
             try:
-                rows = await asyncio.to_thread(fetch, GAMMA, slug=f"{c.lower()}-updown-5m-{start}")
+                rows = await asyncio.to_thread(fetch, GAMMA, slug=f"{c.lower()}-updown-{TF}-{start}")
                 mk = parse_market(rows[0]) if rows else None
                 out[c] = ("findes ikke" if not mk else "anden afgørelse" if not mk["twap"]
                           else "åbent" if mk["open"] else "lukket")
@@ -408,7 +413,7 @@ def status(s, feeds, running=True):
     def when(t):
         return datetime.fromtimestamp(t, DK).strftime("%d/%m %H:%M")
 
-    out = ["# v3 Liquidation Hunter (papirpenge)", "",
+    out = [f"# v3 Liquidation Hunter, {TF[:-1]}-minutters runder (papirpenge)", "",
            f"Opdateret {when(time.time())}. {'Kører.' if running else 'Session slut.'} Startet {when(s['since'])}.", "",
            "| | |", "|---|---|",
            f"| **Saldo** | **${bank:,.2f}** |",
@@ -443,8 +448,8 @@ def push(log):
     def git(*a):
         return subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True, timeout=60)
     try:
-        git("add", "data")
-        git("commit", "-m", "v3: papir-status " + datetime.now(DK).strftime("%d/%m %H:%M"))
+        git("add", DATA.name)
+        git("commit", "-m", f"v3 {TF}: papir-status " + datetime.now(DK).strftime("%d/%m %H:%M"))
         for _ in range(3):
             git("pull", "--rebase", "origin", "main")
             r = git("push", "origin", "HEAD:main")

@@ -4,7 +4,7 @@
 
 Se resultatet i [data/STATUS.md](data/STATUS.md). Det opdateres cirka hvert 5. minut.
 
-Dashboard: https://frankroed28-svg.github.io/V3/ (siden ligger på branch `gh-pages`).
+Dashboard: https://frankroed28-svg.github.io/V3/ (siden ligger på branch `gh-pages`). Tryk på "15 min" øverst for 15-minutters forsøget.
 
 ## Sådan virker den
 
@@ -29,3 +29,7 @@ Indsatsen er kvart Kelly, højst 2 % af saldoen pr. handel og 5 % i alt.
 - **Start:** sker af sig selv. Når en runde slutter, starter botten den næste. En vagt tjekker desuden, om den er gået i stå. Saldoen fortsætter.
 - **Stop:** åbn Actions, vælg "v3 vagt", tryk ... og *Disable workflow*. Stop derefter kørslen af "v3 liquidation hunter" med *Cancel workflow*, så starter den ikke igen.
 - **Nulstil:** slet `data/state.json`, mens botten er stoppet.
+
+## 15-minutters forsøg
+
+Kører ved siden af med egne $500 og egen saldo i `data15`. Samme regler, men den køber kun i rundens sidste 5 minutter. Se [data15/STATUS.md](data15/STATUS.md). Start igen ved at rette `START15`.

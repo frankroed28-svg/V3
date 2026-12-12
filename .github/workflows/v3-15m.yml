@@ -1,0 +1,49 @@
+name: v3 15 min
+
+# 15-minutters forsøget med egen saldo i data15. Starter, når START15 ændres. Kører ca. 23 timer i fire job,
+# fordi GitHub stopper et job efter 6 timer. Rører kun dette repo.
+on:
+  push:
+    branches: [main]
+    paths: ["START15"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: v3-15m
+  cancel-in-progress: false
+
+jobs:
+  jagt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    strategy:
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        del: [1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python -m pip install -q requests websockets pytest
+      - run: python -m pytest -q
+      - env: {PYTHONUNBUFFERED: "1", V3_MODE: "15m"}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python bot.py --seconds 20700 --commit
+
+  # Starter næste runde, når denne er slut. Stopper ikke, medmindre kørslen annulleres.
+  igen:
+    needs: jagt
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}"}
+        run: gh api -X POST "repos/$GH_REPO/actions/workflows/v3-15m.yml/dispatches" -f ref=main

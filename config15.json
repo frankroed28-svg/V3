@@ -1,0 +1,4 @@
+{
+  "_note": "Kun forskellen fra config.json. Køber kun i rundens sidste 5 minutter.",
+  "entry_max_left": 300
+}

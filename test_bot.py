@@ -147,3 +147,12 @@ def test_whole_trade_from_cascade_to_settlement(tmp_path, monkeypatch):
     b.acc.settle(pos, "down")
     assert b.acc.s["cash"] == pytest.approx(CFG["start_usd"] - pos["cost"] + pos["shares"])
     assert "1 (1 vundet)" in bot.status(b.acc.s, {"OKX": "forbundet"})
+
+
+def test_15_minute_mode_is_separate():
+    import os, subprocess
+    code = "import bot; print(bot.TF, bot.STEP, bot.DATA.name, bot.CFG['entry_max_left'])"
+    env = {**os.environ, "V3_MODE": "15m"}
+    out = subprocess.run([sys.executable, "-c", code], cwd=Path(__file__).parent, env=env,
+                         capture_output=True, text=True, check=True).stdout.split()
+    assert out == ["15m", "900", "data15", "300"]
