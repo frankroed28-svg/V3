@@ -166,7 +166,7 @@
  },
  "liqs": {
   "OKX": 2433,
-  "Binance": 1619,
+  "Binance": 1620,
   "Gate": 1244,
   "Bybit": 1436
  },
@@ -361,7 +361,7 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797107889.4978075,
+ "updated": 1797108191.4615877,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
