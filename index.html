@@ -47,7 +47,7 @@ dialog button{font:inherit;color:var(--ink);background:#141d2c;border:1px solid 
 </head>
 <body>
 <main>
-<header><h1><i>v3</i> // Liquidation Hunter</h1><span class="tag w">PAPIRPENGE</span><nav class="tf" aria-label="Runder"><a href="#5">5 min</a><a href="#15">15 min</a></nav><span id="clock" title="Tid til runden slutter"></span></header>
+<header><h1><i>v3</i> // Liquidation Hunter</h1><span class="tag w">PAPIRPENGE</span><nav class="tf" aria-label="Runder"><a href="#5">5 min</a><a href="#15">15 min</a><a href="#lag">Forsinkelse</a></nav><span id="clock" title="Tid til runden slutter"></span></header>
 <div id="tick"><div></div></div>
 <div id="warn" hidden></div>
 <div class="grid">
@@ -65,7 +65,7 @@ dialog button{font:inherit;color:var(--ink);background:#141d2c;border:1px solid 
 <dialog id="dlg" aria-labelledby="dt"><div class="top"><h2 id="dt"></h2><button id="dx">Luk</button></div><div id="db"></div></dialog>
 <script>
 'use strict';
-const TF=location.hash==='#15'?15:5,SPAN=TF*60,DIR=TF===15?'data15':'data';
+const TF={'#15':15,'#lag':'lag'}[location.hash]||5,SPAN=TF===15?900:300,DIR={15:'data15',lag:'datalag'}[TF]||'data';
 addEventListener('hashchange',()=>location.reload());
 document.querySelectorAll('.tf a').forEach(a=>a.getAttribute('href')==='#'+TF&&a.setAttribute('aria-current','page'));
 const COINS=['BTC','ETH','SOL','XRP','DOGE','HYPE','BNB'],HEX={BTC:'#d98a1f',ETH:'#3f86f0',SOL:'#e0559f',XRP:'#16a0a8',DOGE:'#b9b4e8',HYPE:'#8fae3a',BNB:'#8a6cf0'},RAW='https://raw.githubusercontent.com/frankroed28-svg/V3/main/';
@@ -197,7 +197,7 @@ feed('Gate','wss://fx-ws.gateio.ws/v4/ws/usdt',()=>({time:Math.floor(now()),chan
 
 async function load(){try{const g=async f=>{const r=await fetch(RAW+f,{cache:'no-store'});if(!r.ok)throw Error(r.status);return r.json()};
   const [c,b]=await Promise.all([g('config.json'),g(DIR+'/state.json')]);cfg={...cfg,...c};const ny=b.updated!==bot?.updated;bot=b;ny?drawBot():age()}
-  catch(e){console.warn(e);if(!bot)$('upd').textContent=TF===15?'starter op':'fejl, prøver igen'}}
+  catch(e){console.warn(e);if(!bot)$('upd').textContent=TF!==5?'starter op':'fejl, prøver igen'}}
 drawLog();tick();load();setInterval(tick,1e3);setInterval(()=>document.hidden||load(),6e4);
 addEventListener('resize',()=>bot&&drawBot());
 </script>
