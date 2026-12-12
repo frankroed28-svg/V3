@@ -1,6 +1,20 @@
 {
- "cash": 522.7403717219956,
- "open": [],
+ "cash": 512.2855642875558,
+ "open": [
+  {
+   "slug": "xrp-updown-5m-1797108000",
+   "coin": "XRP",
+   "side": "down",
+   "shares": 15.105069118255022,
+   "price": 0.69,
+   "fee": 0.0323097428439475,
+   "cost": 10.454807434439912,
+   "p": 0.7557702678630727,
+   "p_raw": 0.7557702678630727,
+   "t": 1797108242.492911,
+   "end": 1797108300
+  }
+ ],
  "closed": [
   {
    "slug": "sol-updown-5m-1797072600",
@@ -306,14 +320,14 @@
  "since": 1797066273.1968749,
  "cascades": 355,
  "skips": {
-  "gammel pris": 2496,
+  "gammel pris": 2517,
   "varmer op": 1427,
-  "markedet var med": 38184,
-  "ikke afgjort nok": 10517
+  "markedet var med": 38421,
+  "ikke afgjort nok": 10591
  },
  "liqs": {
   "Binance": 871,
-  "Bybit": 728,
+  "Bybit": 729,
   "OKX": 950,
   "Gate": 696
  },
@@ -326,7 +340,7 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797108115.6535754,
+ "updated": 1797108417.305251,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
