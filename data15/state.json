@@ -59,8 +59,8 @@
  },
  "liqs": {
   "Gate": 703,
-  "Binance": 883,
-  "OKX": 962,
+  "Binance": 884,
+  "OKX": 963,
   "Bybit": 732
  },
  "cascade_log": [
@@ -254,7 +254,7 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797107408.263307,
+ "updated": 1797107709.8296623,
  "running": true,
  "feeds": {
   "Bybit": "forbundet",
