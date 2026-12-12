@@ -1,6 +1,6 @@
 # v3 Liquidation Hunter (papirpenge)
 
-Opdateret 12/12 01:57. Kører. Startet 11/12 22:30.
+Opdateret 12/12 02:03. Kører. Startet 11/12 22:30.
 
 | | |
 |---|---|
@@ -9,7 +9,7 @@ Opdateret 12/12 01:57. Kører. Startet 11/12 22:30.
 | Afgjorte handler | 1 (0 vundet) |
 | Åbne handler | 0 |
 | Betalt i gebyr | $0.20 |
-| Kaskader set | 147 |
+| Kaskader set | 149 |
 
 Modellen ventede 34% vundne. Det blev 0%.
 
@@ -25,10 +25,10 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 240 |
-| Bybit | forbundet | 244 |
-| Gate | forbundet | 188 |
-| OKX | forbundet | 507 |
+| Binance | forbundet | 246 |
+| Bybit | forbundet | 246 |
+| Gate | forbundet | 192 |
+| OKX | forbundet | 508 |
 
 ## Markeder på Polymarket
 
@@ -49,7 +49,7 @@ Tjek under kaskader, cirka ét i sekundet.
 | Grund | Tjek |
 |---|---|
 | aftenpause | 356 |
-| ordrebog uklar | 167 |
+| ordrebog uklar | 184 |
 | for lille uenighed med markedet | 28 |
 | tom ordrebog | 8 |
 | for stort spread | 1 |
