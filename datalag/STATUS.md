@@ -1,17 +1,17 @@
 # v3 Forsinkelse, sidste minut af 5-minutters runder (papirpenge)
 
-Opdateret 12/12 17:57. Kører. Startet 12/12 10:04.
+Opdateret 12/12 18:02. Kører. Startet 12/12 10:04.
 
 | | |
 |---|---|
-| **Saldo** | **$506.26** |
-| Resultat | $+6.26 |
-| Afgjorte handler | 12 (9 vundet) |
-| Åbne handler | 1 |
+| **Saldo** | **$511.49** |
+| Resultat | $+11.49 |
+| Afgjorte handler | 13 (10 vundet) |
+| Åbne handler | 0 |
 | Betalt i gebyr | $0.46 |
 | Kaskader set | 264 |
 
-Modellen ventede 87% vundne. Det blev 75%.
+Modellen ventede 87% vundne. Det blev 77%.
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -19,6 +19,7 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Tid | Mønt | Gæt | Pris | Resultat |
 |---|---|---|---|---|
+| 12/12 17:54 | HYPE | op | 66¢ | $+5.23 |
 | 12/12 17:44 | XRP | ned | 69¢ | $+4.46 |
 | 12/12 15:49 | HYPE | ned | 87¢ | $+1.48 |
 | 12/12 15:34 | HYPE | ned | 75¢ | $+3.27 |
@@ -37,7 +38,7 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | Kilde | Status | Likvidationer |
 |---|---|---|
 | Binance | forbundet | 604 |
-| Bybit | forbundet | 525 |
+| Bybit | forbundet | 526 |
 | Gate | forbundet | 555 |
 | OKX | forbundet | 776 |
 
@@ -59,7 +60,7 @@ Tjek under kaskader, cirka ét i sekundet.
 
 | Grund | Tjek |
 |---|---|
-| markedet var med | 26654 |
-| ikke afgjort nok | 6412 |
-| gammel pris | 1559 |
+| markedet var med | 26934 |
+| ikke afgjort nok | 6506 |
+| gammel pris | 1570 |
 | varmer op | 1010 |
