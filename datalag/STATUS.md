@@ -1,6 +1,6 @@
 # v3 Forsinkelse, sidste minut af 5-minutters runder (papirpenge)
 
-Opdateret 12/12 17:01. Kører. Startet 12/12 10:04.
+Opdateret 12/12 17:06. Kører. Startet 12/12 10:04.
 
 | | |
 |---|---|
@@ -35,10 +35,10 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 526 |
+| Binance | forbundet | 528 |
 | Bybit | forbundet | 475 |
-| Gate | forbundet | 501 |
-| OKX | forbundet | 710 |
+| Gate | forbundet | 502 |
+| OKX | forbundet | 712 |
 
 ## Markeder på Polymarket
 
@@ -58,7 +58,7 @@ Tjek under kaskader, cirka ét i sekundet.
 
 | Grund | Tjek |
 |---|---|
-| markedet var med | 23366 |
-| ikke afgjort nok | 5725 |
-| gammel pris | 1387 |
+| markedet var med | 23698 |
+| ikke afgjort nok | 5756 |
+| gammel pris | 1409 |
 | varmer op | 1010 |
