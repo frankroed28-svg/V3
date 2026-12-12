@@ -14,6 +14,7 @@ main{max-width:1500px;margin:auto;padding:6px}
 header{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;padding:6px 4px}
 h1{font-size:15px;margin:0;letter-spacing:-.02em}h1 i{font-style:normal;color:var(--SOL)}
 .tag{border:1px solid;border-radius:2px;padding:0 6px;font-size:11px;font-weight:700}
+.tf{display:flex;border:1px solid var(--line);border-radius:3px;overflow:hidden}.tf a{color:var(--dim);text-decoration:none;padding:2px 9px}.tf a[aria-current]{background:var(--ink);color:#05080e;font-weight:700}.tf a:focus-visible{outline:2px solid var(--warn)}
 #clock{margin-left:auto;font-size:14px;font-weight:700}
 .dim{color:var(--dim)}.g{color:var(--good)}.r{color:var(--bad)}.w{color:var(--warn)}
 #tick{overflow:hidden;white-space:nowrap;border-block:1px solid var(--line);padding:4px 0;margin-bottom:6px}
@@ -46,7 +47,7 @@ dialog button{font:inherit;color:var(--ink);background:#141d2c;border:1px solid 
 </head>
 <body>
 <main>
-<header><h1><i>v3</i> // Liquidation Hunter</h1><span class="tag w">PAPIRPENGE</span><span id="clock" title="Tid til runden slutter"></span></header>
+<header><h1><i>v3</i> // Liquidation Hunter</h1><span class="tag w">PAPIRPENGE</span><nav class="tf" aria-label="Runder"><a href="#5">5 min</a><a href="#15">15 min</a></nav><span id="clock" title="Tid til runden slutter"></span></header>
 <div id="tick"><div></div></div>
 <div id="warn" hidden></div>
 <div class="grid">
@@ -64,6 +65,9 @@ dialog button{font:inherit;color:var(--ink);background:#141d2c;border:1px solid 
 <dialog id="dlg" aria-labelledby="dt"><div class="top"><h2 id="dt"></h2><button id="dx">Luk</button></div><div id="db"></div></dialog>
 <script>
 'use strict';
+const TF=location.hash==='#15'?15:5,SPAN=TF*60,DIR=TF===15?'data15':'data';
+addEventListener('hashchange',()=>location.reload());
+document.querySelectorAll('.tf a').forEach(a=>a.getAttribute('href')==='#'+TF&&a.setAttribute('aria-current','page'));
 const COINS=['BTC','ETH','SOL','XRP','DOGE','HYPE','BNB'],HEX={BTC:'#d98a1f',ETH:'#3f86f0',SOL:'#e0559f',XRP:'#16a0a8',DOGE:'#b9b4e8',HYPE:'#8fae3a',BNB:'#8a6cf0'},RAW='https://raw.githubusercontent.com/frankroed28-svg/V3/main/';
 // Samme formler som model.py. config.json fra repoet overskriver tallene her.
 let cfg={hawkes_alpha:.06,hawkes_beta:.1,cascade_multiple:5,cascade_min_rise:.1,ofi_smooth_sec:2,ofi_min:.3,min_edge:.025,start_usd:1000},bot=null,sel='BTC',open=null;
@@ -110,7 +114,7 @@ function drawBot(){
 }
 function skips(n){const k=Object.entries(bot.skips).sort((a,b)=>b[1]-a[1]),m=k[0]?.[1]||1;return k.slice(0,n).map(([t,c])=>`<div class="bar"><span>${esc(t)}</span><b>${c}</b><i style="width:${c/m*100}%"></i></div>`).join('')||'<span class="dim">Ingen endnu</span>'}
 function age(){if(!bot?.updated)return;const old=now()-bot.updated>1500||bot.running===false;$('upd').textContent='kl. '+tm(bot.updated);$('warn').hidden=!old;
-  if(old)$('warn').innerHTML=`Botten har ikke skrevet siden ${day(bot.updated)}. <a href="https://github.com/frankroed28-svg/V3/edit/main/START">Ret en linje i START og gem</a>, hvis den er stoppet.`}
+  if(old)$('warn').innerHTML=`Botten har ikke skrevet siden ${day(bot.updated)}. Den burde genstarte af sig selv inden for en halv time. Ellers <a href="https://github.com/frankroed28-svg/V3/actions">se Actions</a>.`}
 function logRows(n){const r=tape.map(x=>[x.t,'LIKVID','dim',`${x.c} ${x.push>0?'▲ short':x.push<0?'▼ long':'ukendt'} ${x.src}`]);
   if(bot){for(const x of[...bot.closed,...bot.open]){r.push([x.t,'KØB','w',`${x.coin} ${ud(x.side)} ${nf(x.shares,0)} stk ${Math.round(x.price*100)}¢`]);if('pnl'in x)r.push([x.end,x.pnl>0?'VUNDET':'TABT',cls(x.pnl),`${x.coin} ${sgn(x.pnl)}`])}
     for(const x of bot.cascade_log||[])r.push([x.t,'KASKADE','r',`${x.coin} ordrebog ${x.ofi<0?'▼':'▲'} ${nf(Math.abs(x.ofi))}`])}
@@ -126,7 +130,7 @@ function tick(){
   const o=S[top].ofi,an=Math.PI*(1-(o+1)/2),q=(r,a)=>`${60+r*Math.cos(a)} ${58-r*Math.sin(a)}`,ok=S[top].ot;
   $('oc').innerHTML=`<b style="color:var(--${top})">${top}</b>`;
   $('ga').innerHTML=`<svg viewBox="0 0 120 92" style="height:118px"><path d="M${q(46,Math.PI)}A46 46 0 0 1 ${q(46,Math.PI/2+.03)}" stroke="#ff4d6a" stroke-width="9" fill="none"/><path d="M${q(46,Math.PI/2-.03)}A46 46 0 0 1 ${q(46,0)}" stroke="#2fe39a" stroke-width="9" fill="none"/>${ok?`<path d="M60 58L${q(38,an)}" stroke="#e9eef7" stroke-width="2.5"/>`:''}<circle cx="60" cy="58" r="4" fill="#e9eef7"/><text x="60" y="76" text-anchor="middle" fill="#e9eef7" font-size="14" font-weight="700">${ok?(o>0?'+':'')+nf(o):'–'}</text><text x="60" y="89" text-anchor="middle" fill="#93a1b8" font-size="10">${!ok?'venter':Math.abs(o)<cfg.ofi_min?'uklar':o>0?'flest købere':'flest sælgere'}</text></svg>`;
-  const left=300-Math.floor(now())%300;$('clock').textContent=`${Math.floor(left/60)}:${String(left%60).padStart(2,'0')}`;
+  const left=SPAN-Math.floor(now())%SPAN;$('clock').textContent=`${Math.floor(left/60)}:${String(left%60).padStart(2,'0')}`;
   const up=Object.keys(feeds).filter(k=>feeds[k]).length;$('live').textContent=up?`${up} af 4 børser`:'ingen forbindelse';$('live').className=up?'g':'r';
   if(open==='pH'||open==='hero'||open==='pO')fill(true);
 }
@@ -192,8 +196,8 @@ feed('Binance','wss://fstream.binance.com/market/ws/!forceOrder@arr',null,d=>{if
 feed('Gate','wss://fx-ws.gateio.ws/v4/ws/usdt',()=>({time:Math.floor(now()),channel:'futures.public_liquidates',event:'subscribe',payload:COINS.map(c=>c+'_USDT')}),d=>{if(d.event==='update')d.result.forEach(x=>liq('Gate',x.contract.split('_')[0],0,+x.price))});
 
 async function load(){try{const g=async f=>{const r=await fetch(RAW+f,{cache:'no-store'});if(!r.ok)throw Error(r.status);return r.json()};
-  const [c,b]=await Promise.all([g('config.json'),g('data/state.json')]);cfg={...cfg,...c};const ny=b.updated!==bot?.updated;bot=b;ny?drawBot():age()}
-  catch(e){console.warn(e);if(!bot)$('upd').textContent='fejl, prøver igen'}}
+  const [c,b]=await Promise.all([g('config.json'),g(DIR+'/state.json')]);cfg={...cfg,...c};const ny=b.updated!==bot?.updated;bot=b;ny?drawBot():age()}
+  catch(e){console.warn(e);if(!bot)$('upd').textContent=TF===15?'starter op':'fejl, prøver igen'}}
 drawLog();tick();load();setInterval(tick,1e3);setInterval(()=>document.hidden||load(),6e4);
 addEventListener('resize',()=>bot&&drawBot());
 </script>
