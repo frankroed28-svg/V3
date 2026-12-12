@@ -1,17 +1,17 @@
 # v3 Forsinkelse, sidste minut af 5-minutters runder (papirpenge)
 
-Opdateret 12/12 22:12. Kører. Startet 12/12 10:04.
+Opdateret 12/12 22:17. Kører. Startet 12/12 10:04.
 
 | | |
 |---|---|
-| **Saldo** | **$512.29** |
-| Resultat | $+12.29 |
-| Afgjorte handler | 21 (15 vundet) |
-| Åbne handler | 1 |
+| **Saldo** | **$502.04** |
+| Resultat | $+2.04 |
+| Afgjorte handler | 22 (15 vundet) |
+| Åbne handler | 0 |
 | Betalt i gebyr | $1.25 |
 | Kaskader set | 363 |
 
-Modellen ventede 84% vundne. Det blev 71%.
+Modellen ventede 84% vundne. Det blev 68%.
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -19,6 +19,7 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Tid | Mønt | Gæt | Pris | Resultat |
 |---|---|---|---|---|
+| 12/12 22:09 | HYPE | op | 73¢ | $-10.25 |
 | 12/12 21:44 | XRP | ned | 69¢ | $-10.45 |
 | 12/12 20:29 | BTC | ned | 67¢ | $-10.67 |
 | 12/12 20:14 | BTC | op | 71¢ | $+4.21 |
@@ -38,7 +39,6 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | 12/12 14:34 | SOL | ned | 78¢ | $+2.75 |
 | 12/12 14:09 | BNB | ned | 57¢ | $-10.07 |
 | 12/12 12:59 | DOGE | op | 72¢ | $+3.85 |
-| 12/12 12:39 | DOGE | ned | 51¢ | $+9.43 |
 
 ## Datakilder
 
@@ -67,7 +67,7 @@ Tjek under kaskader, cirka ét i sekundet.
 
 | Grund | Tjek |
 |---|---|
-| markedet var med | 39767 |
+| markedet var med | 40101 |
 | ikke afgjort nok | 10939 |
-| gammel pris | 2680 |
-| varmer op | 1454 |
+| gammel pris | 2721 |
+| varmer op | 1464 |
