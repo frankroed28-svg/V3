@@ -12,7 +12,7 @@ Dashboard: https://frankroed28-svg.github.io/V3/ (siden ligger på branch `gh-pa
 2. En Hawkes-proces måler, om de kommer hurtigere og hurtigere: `λ(t) = μ + Σ α·e^(−β(t − tᵢ))`.
 3. Ved en kaskade viser ordrebogen retningen: `OFI = (Q_bid − Q_ask) / (Q_bid + Q_ask)`.
 4. Den regner sandsynligheden for op eller ned i Polymarkets 5-minutters marked og læser den rigtige ordrebog.
-5. Den køber kun, hvis fordelen er mindst 2,5 cent pr. andel efter gebyr. Ellers gør den ingenting. Siden runde 3 handler den ikke kl. 18-24, ikke med mere end 200 sekunder tilbage, og kun når dens egen chance er mindst 10 point over prisen. Chancen er halvt modellens og halvt markedets, og prisen skal være 20-85 cent.
+5. Den køber kun, hvis fordelen er mindst 2,25 cent pr. andel efter gebyr. Ellers gør den ingenting. Siden runde 3 handler den ikke kl. 18-24, ikke med mere end 200 sekunder tilbage, og kun når dens egen chance er mindst 10 point over prisen. Chancen er halvt modellens og halvt markedets, og prisen skal være 20-85 cent.
 6. Handlen holdes til udløb og afregnes efter Polymarkets officielle resultat.
 
 Fra 13/12 satser den fast 20 % af saldoen pr. handel og højst 60 % i alt (før: kvart Kelly, højst 2 % pr. handel og 5 % i alt). Er der ikke nok billige andele i ordrebogen, bliver handlen mindre.
