@@ -17,8 +17,9 @@
   "min_edge": 0.025,
   "max_spread": 0.03,
   "kelly": 0.25,
-  "max_bet": 0.02,
-  "max_exposure": 0.05,
+  "max_bet": 0.20,
+  "fixed_bet": true,
+  "max_exposure": 0.60,
   "entry_min_left": 20,
   "entry_max_left": 200,
   "latency_sec": 0.3

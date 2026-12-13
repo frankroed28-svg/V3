@@ -64,8 +64,12 @@ def test_fee_and_walk():
 
 
 def test_stake_is_capped():
-    assert m.stake(.9, .5, 1000, CFG) == 20
-    assert m.stake(.4, .5, 1000, CFG) == 0
+    kelly = {"kelly": .25, "max_bet": .02}
+    assert m.stake(.9, .5, 1000, kelly) == 20
+    assert m.stake(.52, .5, 1000, kelly) == pytest.approx(10)
+    fixed = {"kelly": .25, "max_bet": .2, "fixed_bet": True}
+    assert m.stake(.55, .5, 1000, fixed) == 200
+    assert m.stake(.4, .5, 1000, fixed) == 0
 
 
 def raw_market(**kw):
@@ -140,7 +144,7 @@ def test_whole_trade_from_cascade_to_settlement(tmp_path, monkeypatch):
     assert asyncio.run(b.hunt("BTC", start)) is None
     assert b.acc.s["open"][0]["p"] == pytest.approx((b.acc.s["open"][0]["p_raw"] + .495) / 2)
     pos = b.acc.s["open"][0]
-    assert pos["side"] == "down" and 5 <= pos["cost"] <= 20.0001
+    assert pos["side"] == "down" and 5 <= pos["cost"] <= CFG["start_usd"] * CFG["max_bet"] + 1e-4
     assert b.acc.s["cash"] == pytest.approx(CFG["start_usd"] - pos["cost"])
     b.acc.s = json.loads((tmp_path / "state.json").read_text())  # genstart
     pos = b.acc.s["open"][0]

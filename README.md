@@ -15,7 +15,7 @@ Dashboard: https://frankroed28-svg.github.io/V3/ (siden ligger på branch `gh-pa
 5. Den køber kun, hvis fordelen er mindst 2,5 cent pr. andel efter gebyr. Ellers gør den ingenting. Siden runde 3 handler den ikke kl. 18-24, ikke med mere end 200 sekunder tilbage, og kun når dens egen chance er mindst 10 point over prisen. Chancen er halvt modellens og halvt markedets, og prisen skal være 20-85 cent.
 6. Handlen holdes til udløb og afregnes efter Polymarkets officielle resultat.
 
-Indsatsen er kvart Kelly, højst 2 % af saldoen pr. handel og 5 % i alt.
+Fra 13/12 satser den fast 20 % af saldoen pr. handel og højst 60 % i alt (før: kvart Kelly, højst 2 % pr. handel og 5 % i alt). Er der ikke nok billige andele i ordrebogen, bliver handlen mindre.
 
 ## Ærligt talt
 

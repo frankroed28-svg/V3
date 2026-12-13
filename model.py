@@ -116,9 +116,11 @@ def fee_per_share(price, rate, exponent=1):
 
 
 def stake(p, cost, bank, cfg):
-    """Kvart Kelly med loft. cost er pris + gebyr pr. andel."""
+    """Kelly med loft, eller fast andel af saldoen. cost er pris + gebyr pr. andel."""
     if not 0 < cost < 1 or p <= cost:
         return 0.0
+    if cfg.get("fixed_bet"):
+        return bank * cfg["max_bet"]
     return bank * min(cfg["max_bet"], cfg["kelly"] * (p - cost) / (1 - cost))
 
 
