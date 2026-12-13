@@ -58,9 +58,9 @@
   "aftenpause": 490
  },
  "liqs": {
-  "Gate": 963,
-  "Binance": 1294,
-  "OKX": 1401,
+  "Gate": 964,
+  "Binance": 1295,
+  "OKX": 1402,
   "Bybit": 1108
  },
  "cascade_log": [
@@ -254,8 +254,8 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797127915.631339,
- "running": true,
+ "updated": 1797128026.4524548,
+ "running": false,
  "feeds": {
   "Bybit": "forbundet",
   "Binance": "forbundet",
