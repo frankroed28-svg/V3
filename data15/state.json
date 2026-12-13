@@ -271,7 +271,7 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797187641.3251653,
+ "updated": 1797187942.6855512,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
@@ -281,7 +281,7 @@
  },
  "mu": {
   "BTC": 0.002,
-  "ETH": 0.002308550776158642,
+  "ETH": 0.002,
   "SOL": 0.002,
   "XRP": 0.002,
   "DOGE": 0.002,
