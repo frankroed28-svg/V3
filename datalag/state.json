@@ -1,6 +1,20 @@
 {
- "cash": 373.8606830882348,
- "open": [],
+ "cash": 360.94262308823477,
+ "open": [
+  {
+   "slug": "sol-updown-5m-1797193500",
+   "coin": "SOL",
+   "side": "up",
+   "shares": 15.0,
+   "price": 0.86,
+   "fee": 0.01806,
+   "cost": 12.91806,
+   "p": 0.9147801920541629,
+   "p_raw": 0.9147801920541629,
+   "t": 1797193740.5593665,
+   "end": 1797193800
+  }
+ ],
  "closed": [
   {
    "slug": "sol-updown-5m-1797072600",
@@ -651,15 +665,15 @@
  "since": 1797066273.1968749,
  "cascades": 1108,
  "skips": {
-  "gammel pris": 8027,
+  "gammel pris": 8063,
   "varmer op": 3468,
-  "markedet var med": 121046,
-  "ikke afgjort nok": 28565
+  "markedet var med": 121318,
+  "ikke afgjort nok": 28587
  },
  "liqs": {
-  "Binance": 3163,
+  "Binance": 3164,
   "Bybit": 2690,
-  "OKX": 2590,
+  "OKX": 2591,
   "Gate": 2520
  },
  "markets": {
@@ -671,7 +685,7 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797193660.4897132,
+ "updated": 1797193962.1077077,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
@@ -680,7 +694,7 @@
   "Gate": "forbundet"
  },
  "mu": {
-  "BTC": 0.0021111111111111113,
+  "BTC": 0.002,
   "ETH": 0.002,
   "SOL": 0.002,
   "XRP": 0.002,
