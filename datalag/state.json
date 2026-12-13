@@ -396,13 +396,13 @@
  "since": 1797066273.1968749,
  "cascades": 513,
  "skips": {
-  "gammel pris": 4426,
+  "gammel pris": 4454,
   "varmer op": 1795,
-  "markedet var med": 54724,
-  "ikke afgjort nok": 14471
+  "markedet var med": 55027,
+  "ikke afgjort nok": 14525
  },
  "liqs": {
-  "Binance": 1263,
+  "Binance": 1264,
   "Bybit": 1094,
   "OKX": 1374,
   "Gate": 943
@@ -416,7 +416,7 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797126218.166863,
+ "updated": 1797126519.8895304,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
@@ -426,7 +426,7 @@
  },
  "mu": {
   "BTC": 0.004777777777777778,
-  "ETH": 0.004333333333333334,
+  "ETH": 0.004222222222222223,
   "SOL": 0.002,
   "XRP": 0.002,
   "DOGE": 0.002,
