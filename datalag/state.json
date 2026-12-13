@@ -566,20 +566,20 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797165277.9144783,
+ "updated": 1797165402.3007863,
  "running": true,
  "feeds": {
-  "OKX": "forbundet",
   "Binance": "forbundet",
-  "Bybit": "forbundet",
-  "Gate": "forbundet"
+  "OKX": "forbundet",
+  "Gate": "forbundet",
+  "Bybit": "forbundet"
  },
  "mu": {
-  "BTC": 0.015222222222222224,
-  "ETH": 0.00977777777777778,
-  "SOL": 0.005555555555555556,
+  "BTC": 0.002,
+  "ETH": 0.002,
+  "SOL": 0.002,
   "XRP": 0.002,
-  "DOGE": 0.0025555555555555557,
+  "DOGE": 0.002,
   "HYPE": 0.002,
   "BNB": 0.002
  },
