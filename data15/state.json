@@ -78,7 +78,7 @@
   "Gate": 2521,
   "Binance": 3154,
   "OKX": 2600,
-  "Bybit": 2684
+  "Bybit": 2685
  },
  "cascade_log": [
   {
@@ -271,7 +271,7 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797190655.1721811,
+ "updated": 1797190956.5376067,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
