@@ -1,6 +1,6 @@
 # v3 Forsinkelse, sidste minut af 5-minutters runder (papirpenge)
 
-Opdateret 13/12 21:47. Kører. Startet 12/12 10:04.
+Opdateret 13/12 21:52. Kører. Startet 12/12 10:04.
 
 | | |
 |---|---|
@@ -67,7 +67,7 @@ Tjek under kaskader, cirka ét i sekundet.
 
 | Grund | Tjek |
 |---|---|
-| markedet var med | 122356 |
-| ikke afgjort nok | 28587 |
-| gammel pris | 8172 |
+| markedet var med | 122485 |
+| ikke afgjort nok | 28804 |
+| gammel pris | 8211 |
 | varmer op | 3476 |
