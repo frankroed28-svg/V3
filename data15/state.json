@@ -58,8 +58,8 @@
   "aftenpause": 490
  },
  "liqs": {
-  "Gate": 964,
-  "Binance": 1299,
+  "Gate": 966,
+  "Binance": 1302,
   "OKX": 1406,
   "Bybit": 1109
  },
@@ -254,7 +254,7 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797128430.5362597,
+ "updated": 1797128732.2298799,
  "running": true,
  "feeds": {
   "Bybit": "forbundet",
@@ -264,7 +264,7 @@
  },
  "mu": {
   "BTC": 0.002,
-  "ETH": 0.002,
+  "ETH": 0.0034608139529459267,
   "SOL": 0.002,
   "XRP": 0.002,
   "DOGE": 0.002,
