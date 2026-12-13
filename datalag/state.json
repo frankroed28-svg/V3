@@ -666,13 +666,13 @@
  "since": 1797066273.1968749,
  "cascades": 1113,
  "skips": {
-  "gammel pris": 8493,
-  "varmer op": 3476,
-  "markedet var med": 124864,
-  "ikke afgjort nok": 29608
+  "gammel pris": 8555,
+  "varmer op": 3508,
+  "markedet var med": 125065,
+  "ikke afgjort nok": 29698
  },
  "liqs": {
-  "Binance": 3197,
+  "Binance": 3198,
   "Bybit": 2702,
   "OKX": 2595,
   "Gate": 2522
@@ -686,7 +686,7 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797197882.3755834,
+ "updated": 1797198185.1877306,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
