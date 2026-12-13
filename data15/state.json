@@ -66,7 +66,7 @@
  "since": 1797065868.290922,
  "cascades": 1031,
  "skips": {
-  "ordrebog uklar": 1911,
+  "ordrebog uklar": 1918,
   "for lille uenighed med markedet": 227,
   "tom ordrebog": 219,
   "pris for h\u00f8j eller lav": 7,
@@ -75,8 +75,8 @@
   "varmer op": 3
  },
  "liqs": {
-  "Gate": 2318,
-  "Binance": 2848,
+  "Gate": 2319,
+  "Binance": 2849,
   "OKX": 2398,
   "Bybit": 2400
  },
@@ -271,7 +271,7 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797178374.8996816,
+ "updated": 1797178676.649646,
  "running": true,
  "feeds": {
   "OKX": "forbundet",
@@ -281,7 +281,7 @@
  },
  "mu": {
   "BTC": 0.011000000000000001,
-  "ETH": 0.008777777777777778,
+  "ETH": 0.008555555555555556,
   "SOL": 0.002,
   "XRP": 0.002,
   "DOGE": 0.002,
