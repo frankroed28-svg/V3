@@ -1,6 +1,6 @@
 # v3 Forsinkelse, sidste minut af 5-minutters runder (papirpenge)
 
-Opdateret 13/12 07:53. Kører. Startet 12/12 10:04.
+Opdateret 13/12 07:58. Kører. Startet 12/12 10:04.
 
 | | |
 |---|---|
@@ -9,7 +9,7 @@ Opdateret 13/12 07:53. Kører. Startet 12/12 10:04.
 | Afgjorte handler | 30 (20 vundet) |
 | Åbne handler | 0 |
 | Betalt i gebyr | $1.89 |
-| Kaskader set | 684 |
+| Kaskader set | 689 |
 
 Modellen ventede 84% vundne. Det blev 67%.
 
@@ -44,10 +44,10 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 1778 |
-| Bybit | forbundet | 1834 |
-| Gate | forbundet | 1727 |
-| OKX | forbundet | 1787 |
+| Binance | forbundet | 1796 |
+| Bybit | forbundet | 1839 |
+| Gate | forbundet | 1733 |
+| OKX | forbundet | 1790 |
 
 ## Markeder på Polymarket
 
@@ -57,7 +57,7 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | ETH | åbent |
 | SOL | åbent |
 | XRP | åbent |
-| DOGE | fejl (ConnectionError) |
+| DOGE | åbent |
 | HYPE | åbent |
 | BNB | åbent |
 
@@ -67,7 +67,7 @@ Tjek under kaskader, cirka ét i sekundet.
 
 | Grund | Tjek |
 |---|---|
-| markedet var med | 72657 |
-| ikke afgjort nok | 18536 |
-| gammel pris | 5597 |
+| markedet var med | 73016 |
+| ikke afgjort nok | 18552 |
+| gammel pris | 5607 |
 | varmer op | 2308 |
