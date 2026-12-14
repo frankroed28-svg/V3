@@ -1,17 +1,17 @@
 # v3 Forsinkelse, sidste minut af 5-minutters runder (papirpenge)
 
-Opdateret 14/12 08:18. Kører. Startet 12/12 10:04.
+Opdateret 14/12 08:23. Kører. Startet 12/12 10:04.
 
 | | |
 |---|---|
-| **Saldo** | **$2,649.38** |
-| Resultat | $+2,149.38 |
-| Afgjorte handler | 78 (63 vundet) |
-| Åbne handler | 6 |
-| Betalt i gebyr | $56.48 |
-| Kaskader set | 1534 |
+| **Saldo** | **$3,454.05** |
+| Resultat | $+2,954.05 |
+| Afgjorte handler | 85 (70 vundet) |
+| Åbne handler | 5 |
+| Betalt i gebyr | $67.51 |
+| Kaskader set | 1538 |
 
-Modellen ventede 87% vundne. Det blev 81%.
+Modellen ventede 88% vundne. Det blev 82%.
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -19,6 +19,13 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Tid | Mønt | Gæt | Pris | Resultat |
 |---|---|---|---|---|
+| 14/12 08:19 | BTC | ned | 55¢ | $+407.19 |
+| 14/12 08:14 | SOL | ned | 91¢ | $+0.45 |
+| 14/12 08:14 | BTC | ned | 51¢ | $+388.12 |
+| 14/12 08:09 | BNB | op | 92¢ | $+1.19 |
+| 14/12 08:09 | DOGE | op | 92¢ | $+1.19 |
+| 14/12 08:09 | XRP | op | 92¢ | $+1.19 |
+| 14/12 08:14 | ETH | ned | 91¢ | $+5.35 |
 | 14/12 08:09 | ETH | op | 92¢ | $+14.96 |
 | 14/12 08:09 | SOL | op | 92¢ | $+1.19 |
 | 14/12 08:04 | BTC | ned | 51¢ | $+168.17 |
@@ -32,21 +39,14 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | 14/12 07:54 | BTC | op | 51¢ | $+220.46 |
 | 14/12 07:59 | ETH | ned | 92¢ | $+14.96 |
 | 14/12 07:49 | BNB | op | 52¢ | $+80.59 |
-| 14/12 07:49 | SOL | ned | 54¢ | $+209.90 |
-| 14/12 07:44 | ETH | op | 52¢ | $+180.38 |
-| 14/12 07:44 | BNB | op | 53¢ | $-207.16 |
-| 14/12 07:39 | HYPE | ned | 52¢ | $+47.09 |
-| 14/12 07:39 | ETH | ned | 52¢ | $+150.07 |
-| 14/12 07:34 | ETH | op | 51¢ | $+13.68 |
-| 14/12 07:34 | HYPE | op | 56¢ | $+107.68 |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 4446 |
-| Bybit | forbundet | 3457 |
-| Gate | forbundet | 3192 |
+| Binance | forbundet | 4464 |
+| Bybit | forbundet | 3466 |
+| Gate | forbundet | 3197 |
 | OKX | forbundet | 3362 |
 
 ## Markeder på Polymarket
@@ -67,8 +67,8 @@ Tjek under kaskader, cirka ét i sekundet.
 
 | Grund | Tjek |
 |---|---|
-| markedet var med | 157618 |
+| markedet var med | 157668 |
 | ikke afgjort nok | 35149 |
-| gammel pris | 9696 |
+| gammel pris | 9701 |
 | varmer op | 4443 |
 | under minimum eller risikoloft | 2096 |
