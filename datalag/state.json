@@ -687,10 +687,10 @@
   "ikke afgjort nok": 31296
  },
  "liqs": {
-  "Binance": 3450,
+  "Binance": 3452,
   "Bybit": 2871,
   "OKX": 2734,
-  "Gate": 2602
+  "Gate": 2603
  },
  "markets": {
   "BTC": "\u00e5bent",
@@ -701,17 +701,17 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797206739.5038326,
- "running": false,
+ "updated": 1797206843.1247115,
+ "running": true,
  "feeds": {
-  "Binance": "forbundet",
   "OKX": "forbundet",
   "Bybit": "forbundet",
+  "Binance": "forbundet",
   "Gate": "forbundet"
  },
  "mu": {
-  "BTC": 0.008888888888888889,
-  "ETH": 0.0031111111111111114,
+  "BTC": 0.002,
+  "ETH": 0.002,
   "SOL": 0.002,
   "XRP": 0.002,
   "DOGE": 0.002,
