@@ -1,14 +1,14 @@
 # v3 Forsinkelse, sidste minut af 5-minutters runder (papirpenge)
 
-Opdateret 14/12 07:43. Kører. Startet 12/12 10:04.
+Opdateret 14/12 07:48. Kører. Startet 12/12 10:04.
 
 | | |
 |---|---|
-| **Saldo** | **$1,035.81** |
-| Resultat | $+535.81 |
-| Afgjorte handler | 60 (46 vundet) |
+| **Saldo** | **$1,232.96** |
+| Resultat | $+732.96 |
+| Afgjorte handler | 62 (48 vundet) |
 | Åbne handler | 2 |
-| Betalt i gebyr | $15.97 |
+| Betalt i gebyr | $17.89 |
 | Kaskader set | 1523 |
 
 Modellen ventede 86% vundne. Det blev 77%.
@@ -19,6 +19,8 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Tid | Mønt | Gæt | Pris | Resultat |
 |---|---|---|---|---|
+| 14/12 07:39 | HYPE | ned | 52¢ | $+47.09 |
+| 14/12 07:39 | ETH | ned | 52¢ | $+150.07 |
 | 14/12 07:34 | ETH | op | 51¢ | $+13.68 |
 | 14/12 07:34 | HYPE | op | 56¢ | $+107.68 |
 | 14/12 07:29 | BNB | ned | 56¢ | $+95.86 |
@@ -37,8 +39,6 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | 14/12 00:34 | SOL | ned | 81¢ | $+16.96 |
 | 13/12 21:29 | SOL | op | 86¢ | $+2.08 |
 | 13/12 18:59 | BTC | op | 80¢ | $+1.92 |
-| 13/12 17:34 | ETH | ned | 72¢ | $+10.01 |
-| 13/12 16:59 | ETH | op | 87¢ | $+10.49 |
 
 ## Datakilder
 
@@ -68,7 +68,7 @@ Tjek under kaskader, cirka ét i sekundet.
 | Grund | Tjek |
 |---|---|
 | markedet var med | 157255 |
-| ikke afgjort nok | 34832 |
-| gammel pris | 9666 |
+| ikke afgjort nok | 34906 |
+| gammel pris | 9668 |
 | varmer op | 4443 |
-| under minimum eller risikoloft | 1306 |
+| under minimum eller risikoloft | 1505 |
