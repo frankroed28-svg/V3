@@ -683,7 +683,7 @@
  "skips": {
   "gammel pris": 9587,
   "varmer op": 4065,
-  "markedet var med": 155201,
+  "markedet var med": 155600,
   "ikke afgjort nok": 34192
  },
  "liqs": {
@@ -701,7 +701,7 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797226451.2532241,
+ "updated": 1797226752.7781448,
  "running": true,
  "feeds": {
   "OKX": "forbundet",
