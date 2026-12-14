@@ -1,17 +1,17 @@
 # v3 Forsinkelse, sidste minut af 5-minutters runder (papirpenge)
 
-Opdateret 14/12 08:23. Kører. Startet 12/12 10:04.
+Opdateret 14/12 08:28. Kører. Startet 12/12 10:04.
 
 | | |
 |---|---|
-| **Saldo** | **$3,454.05** |
-| Resultat | $+2,954.05 |
-| Afgjorte handler | 85 (70 vundet) |
-| Åbne handler | 5 |
-| Betalt i gebyr | $67.51 |
-| Kaskader set | 1538 |
+| **Saldo** | **$3,473.42** |
+| Resultat | $+2,973.42 |
+| Afgjorte handler | 90 (75 vundet) |
+| Åbne handler | 6 |
+| Betalt i gebyr | $78.90 |
+| Kaskader set | 1562 |
 
-Modellen ventede 88% vundne. Det blev 82%.
+Modellen ventede 88% vundne. Det blev 83%.
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -19,6 +19,11 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Tid | Mønt | Gæt | Pris | Resultat |
 |---|---|---|---|---|
+| 14/12 08:19 | XRP | ned | 92¢ | $+0.84 |
+| 14/12 08:19 | DOGE | ned | 92¢ | $+1.19 |
+| 14/12 08:19 | BNB | ned | 92¢ | $+1.19 |
+| 14/12 08:19 | SOL | ned | 92¢ | $+1.19 |
+| 14/12 08:19 | ETH | ned | 92¢ | $+14.96 |
 | 14/12 08:19 | BTC | ned | 55¢ | $+407.19 |
 | 14/12 08:14 | SOL | ned | 91¢ | $+0.45 |
 | 14/12 08:14 | BTC | ned | 51¢ | $+388.12 |
@@ -34,20 +39,15 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | 14/12 07:59 | XRP | ned | 92¢ | $+1.19 |
 | 14/12 07:59 | SOL | ned | 92¢ | $+1.19 |
 | 14/12 07:54 | SOL | op | 53¢ | $+132.19 |
-| 14/12 07:59 | BNB | ned | 92¢ | $+1.19 |
-| 14/12 07:59 | DOGE | ned | 92¢ | $+1.19 |
-| 14/12 07:54 | BTC | op | 51¢ | $+220.46 |
-| 14/12 07:59 | ETH | ned | 92¢ | $+14.96 |
-| 14/12 07:49 | BNB | op | 52¢ | $+80.59 |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 4464 |
-| Bybit | forbundet | 3466 |
-| Gate | forbundet | 3197 |
-| OKX | forbundet | 3362 |
+| Binance | forbundet | 4525 |
+| Bybit | forbundet | 3495 |
+| Gate | forbundet | 3207 |
+| OKX | forbundet | 3393 |
 
 ## Markeder på Polymarket
 
@@ -67,8 +67,8 @@ Tjek under kaskader, cirka ét i sekundet.
 
 | Grund | Tjek |
 |---|---|
-| markedet var med | 157668 |
+| markedet var med | 157722 |
 | ikke afgjort nok | 35149 |
-| gammel pris | 9701 |
+| gammel pris | 9702 |
 | varmer op | 4443 |
 | under minimum eller risikoloft | 2096 |
