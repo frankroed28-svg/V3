@@ -1,17 +1,17 @@
 # v3 Forsinkelse, sidste minut af 5-minutters runder (papirpenge)
 
-Opdateret 14/12 07:27. Kører. Startet 12/12 10:04.
+Opdateret 14/12 07:32. Kører. Startet 12/12 10:04.
 
 | | |
 |---|---|
-| **Saldo** | **$559.31** |
-| Resultat | $+59.31 |
-| Afgjorte handler | 50 (36 vundet) |
-| Åbne handler | 6 |
-| Betalt i gebyr | $13.63 |
+| **Saldo** | **$695.90** |
+| Resultat | $+195.90 |
+| Afgjorte handler | 54 (40 vundet) |
+| Åbne handler | 4 |
+| Betalt i gebyr | $14.27 |
 | Kaskader set | 1523 |
 
-Modellen ventede 83% vundne. Det blev 72%.
+Modellen ventede 84% vundne. Det blev 74%.
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -19,6 +19,10 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Tid | Mønt | Gæt | Pris | Resultat |
 |---|---|---|---|---|
+| 14/12 07:14 | BTC | op | 51¢ | $+87.79 |
+| 14/12 07:14 | BNB | op | 91¢ | $+0.45 |
+| 14/12 07:14 | XRP | op | 92¢ | $+1.19 |
+| 14/12 07:14 | ETH | op | 68¢ | $+47.16 |
 | 14/12 07:09 | XRP | op | 92¢ | $+0.84 |
 | 14/12 07:09 | HYPE | op | 60¢ | $+51.87 |
 | 14/12 07:09 | SOL | ned | 92¢ | $+1.19 |
@@ -35,10 +39,6 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | 13/12 14:49 | XRP | op | 71¢ | $-14.24 |
 | 13/12 12:04 | BTC | ned | 34¢ | $+18.57 |
 | 13/12 12:04 | XRP | ned | 60¢ | $+6.56 |
-| 13/12 10:59 | SOL | op | 65¢ | $-10.15 |
-| 13/12 10:04 | SOL | op | 71¢ | $+4.07 |
-| 13/12 09:54 | SOL | op | 82¢ | $+2.18 |
-| 13/12 08:29 | SOL | op | 71¢ | $+1.82 |
 
 ## Datakilder
 
@@ -47,7 +47,7 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | Binance | forbundet | 4411 |
 | Bybit | forbundet | 3443 |
 | Gate | forbundet | 3174 |
-| OKX | forbundet | 3347 |
+| OKX | forbundet | 3350 |
 
 ## Markeder på Polymarket
 
@@ -68,7 +68,7 @@ Tjek under kaskader, cirka ét i sekundet.
 | Grund | Tjek |
 |---|---|
 | markedet var med | 157255 |
-| ikke afgjort nok | 34654 |
+| ikke afgjort nok | 34657 |
 | gammel pris | 9652 |
 | varmer op | 4443 |
-| under minimum eller risikoloft | 673 |
+| under minimum eller risikoloft | 945 |
