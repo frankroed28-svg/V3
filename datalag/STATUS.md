@@ -1,17 +1,17 @@
 # v3 Forsinkelse, sidste minut af 5-minutters runder (papirpenge)
 
-Opdateret 14/12 07:37. Kører. Startet 12/12 10:04.
+Opdateret 14/12 07:43. Kører. Startet 12/12 10:04.
 
 | | |
 |---|---|
-| **Saldo** | **$818.60** |
-| Resultat | $+318.60 |
-| Afgjorte handler | 57 (43 vundet) |
-| Åbne handler | 3 |
-| Betalt i gebyr | $14.94 |
+| **Saldo** | **$1,035.81** |
+| Resultat | $+535.81 |
+| Afgjorte handler | 60 (46 vundet) |
+| Åbne handler | 2 |
+| Betalt i gebyr | $15.97 |
 | Kaskader set | 1523 |
 
-Modellen ventede 85% vundne. Det blev 75%.
+Modellen ventede 86% vundne. Det blev 77%.
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -19,6 +19,9 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Tid | Mønt | Gæt | Pris | Resultat |
 |---|---|---|---|---|
+| 14/12 07:34 | ETH | op | 51¢ | $+13.68 |
+| 14/12 07:34 | HYPE | op | 56¢ | $+107.68 |
+| 14/12 07:29 | BNB | ned | 56¢ | $+95.86 |
 | 14/12 07:19 | SOL | ned | 53¢ | $+97.59 |
 | 14/12 07:19 | BNB | ned | 65¢ | $+4.34 |
 | 14/12 07:29 | DOGE | ned | 52¢ | $+20.77 |
@@ -36,18 +39,15 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | 13/12 18:59 | BTC | op | 80¢ | $+1.92 |
 | 13/12 17:34 | ETH | ned | 72¢ | $+10.01 |
 | 13/12 16:59 | ETH | op | 87¢ | $+10.49 |
-| 13/12 15:44 | SOL | ned | 67¢ | $+26.23 |
-| 13/12 15:34 | BTC | ned | 6¢ | $-81.30 |
-| 13/12 15:29 | BTC | op | 68¢ | $-101.63 |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 4411 |
-| Bybit | forbundet | 3443 |
+| Binance | forbundet | 4413 |
+| Bybit | forbundet | 3444 |
 | Gate | forbundet | 3174 |
-| OKX | forbundet | 3350 |
+| OKX | forbundet | 3351 |
 
 ## Markeder på Polymarket
 
@@ -68,7 +68,7 @@ Tjek under kaskader, cirka ét i sekundet.
 | Grund | Tjek |
 |---|---|
 | markedet var med | 157255 |
-| ikke afgjort nok | 34657 |
-| gammel pris | 9654 |
+| ikke afgjort nok | 34832 |
+| gammel pris | 9666 |
 | varmer op | 4443 |
-| under minimum eller risikoloft | 1218 |
+| under minimum eller risikoloft | 1306 |
