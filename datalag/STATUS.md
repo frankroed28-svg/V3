@@ -1,17 +1,17 @@
 # v3 Forsinkelse, sidste minut af 5-minutters runder (papirpenge)
 
-Opdateret 14/12 08:33. Kører. Startet 12/12 10:04.
+Opdateret 14/12 08:38. Kører. Startet 12/12 10:04.
 
 | | |
 |---|---|
-| **Saldo** | **$3,907.80** |
-| Resultat | $+3,407.80 |
-| Afgjorte handler | 96 (81 vundet) |
+| **Saldo** | **$4,346.87** |
+| Resultat | $+3,846.87 |
+| Afgjorte handler | 102 (87 vundet) |
 | Åbne handler | 6 |
-| Betalt i gebyr | $90.41 |
-| Kaskader set | 1563 |
+| Betalt i gebyr | $101.93 |
+| Kaskader set | 1569 |
 
-Modellen ventede 89% vundne. Det blev 84%.
+Modellen ventede 90% vundne. Det blev 85%.
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -19,6 +19,12 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Tid | Mønt | Gæt | Pris | Resultat |
 |---|---|---|---|---|
+| 14/12 08:29 | BNB | ned | 92¢ | $+1.19 |
+| 14/12 08:29 | DOGE | ned | 92¢ | $+1.19 |
+| 14/12 08:29 | BTC | ned | 59¢ | $+419.35 |
+| 14/12 08:29 | ETH | ned | 92¢ | $+14.96 |
+| 14/12 08:29 | SOL | ned | 92¢ | $+1.19 |
+| 14/12 08:29 | XRP | ned | 92¢ | $+1.19 |
 | 14/12 08:24 | BNB | ned | 92¢ | $+1.19 |
 | 14/12 08:24 | DOGE | ned | 92¢ | $+1.19 |
 | 14/12 08:24 | BTC | ned | 59¢ | $+414.66 |
@@ -33,21 +39,15 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | 14/12 08:19 | BTC | ned | 55¢ | $+407.19 |
 | 14/12 08:14 | SOL | ned | 91¢ | $+0.45 |
 | 14/12 08:14 | BTC | ned | 51¢ | $+388.12 |
-| 14/12 08:09 | BNB | op | 92¢ | $+1.19 |
-| 14/12 08:09 | DOGE | op | 92¢ | $+1.19 |
-| 14/12 08:09 | XRP | op | 92¢ | $+1.19 |
-| 14/12 08:14 | ETH | ned | 91¢ | $+5.35 |
-| 14/12 08:09 | ETH | op | 92¢ | $+14.96 |
-| 14/12 08:09 | SOL | op | 92¢ | $+1.19 |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 4531 |
-| Bybit | forbundet | 3495 |
-| Gate | forbundet | 3208 |
-| OKX | forbundet | 3393 |
+| Binance | forbundet | 4554 |
+| Bybit | forbundet | 3499 |
+| Gate | forbundet | 3214 |
+| OKX | forbundet | 3403 |
 
 ## Markeder på Polymarket
 
@@ -67,7 +67,7 @@ Tjek under kaskader, cirka ét i sekundet.
 
 | Grund | Tjek |
 |---|---|
-| markedet var med | 157776 |
+| markedet var med | 157831 |
 | ikke afgjort nok | 35149 |
 | gammel pris | 9703 |
 | varmer op | 4443 |
