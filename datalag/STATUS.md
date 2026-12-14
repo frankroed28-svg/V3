@@ -1,6 +1,6 @@
 # v3 Forsinkelse, sidste minut af 5-minutters runder (papirpenge)
 
-Opdateret 14/12 12:43. Kører. Startet 12/12 10:04.
+Opdateret 14/12 12:48. Kører. Startet 12/12 10:04.
 
 | | |
 |---|---|
@@ -44,7 +44,7 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 5189 |
+| Binance | forbundet | 5194 |
 | Bybit | forbundet | 4036 |
 | Gate | forbundet | 3891 |
 | OKX | forbundet | 3791 |
@@ -67,9 +67,9 @@ Tjek under kaskader, cirka ét i sekundet.
 
 | Grund | Tjek |
 |---|---|
-| markedet var med | 171753 |
-| ikke afgjort nok | 38490 |
-| gammel pris | 9801 |
+| markedet var med | 172093 |
+| ikke afgjort nok | 38532 |
+| gammel pris | 9804 |
 | varmer op | 4825 |
 | under minimum eller risikoloft | 2096 |
 | for sent | 1 |
