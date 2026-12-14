@@ -1,17 +1,17 @@
 # v3 Forsinkelse, sidste minut af 5-minutters runder (papirpenge)
 
-Opdateret 14/12 07:32. Kører. Startet 12/12 10:04.
+Opdateret 14/12 07:37. Kører. Startet 12/12 10:04.
 
 | | |
 |---|---|
-| **Saldo** | **$695.90** |
-| Resultat | $+195.90 |
-| Afgjorte handler | 54 (40 vundet) |
-| Åbne handler | 4 |
-| Betalt i gebyr | $14.27 |
+| **Saldo** | **$818.60** |
+| Resultat | $+318.60 |
+| Afgjorte handler | 57 (43 vundet) |
+| Åbne handler | 3 |
+| Betalt i gebyr | $14.94 |
 | Kaskader set | 1523 |
 
-Modellen ventede 84% vundne. Det blev 74%.
+Modellen ventede 85% vundne. Det blev 75%.
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -19,6 +19,9 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Tid | Mønt | Gæt | Pris | Resultat |
 |---|---|---|---|---|
+| 14/12 07:19 | SOL | ned | 53¢ | $+97.59 |
+| 14/12 07:19 | BNB | ned | 65¢ | $+4.34 |
+| 14/12 07:29 | DOGE | ned | 52¢ | $+20.77 |
 | 14/12 07:14 | BTC | op | 51¢ | $+87.79 |
 | 14/12 07:14 | BNB | op | 91¢ | $+0.45 |
 | 14/12 07:14 | XRP | op | 92¢ | $+1.19 |
@@ -36,9 +39,6 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | 13/12 15:44 | SOL | ned | 67¢ | $+26.23 |
 | 13/12 15:34 | BTC | ned | 6¢ | $-81.30 |
 | 13/12 15:29 | BTC | op | 68¢ | $-101.63 |
-| 13/12 14:49 | XRP | op | 71¢ | $-14.24 |
-| 13/12 12:04 | BTC | ned | 34¢ | $+18.57 |
-| 13/12 12:04 | XRP | ned | 60¢ | $+6.56 |
 
 ## Datakilder
 
@@ -69,6 +69,6 @@ Tjek under kaskader, cirka ét i sekundet.
 |---|---|
 | markedet var med | 157255 |
 | ikke afgjort nok | 34657 |
-| gammel pris | 9652 |
+| gammel pris | 9654 |
 | varmer op | 4443 |
-| under minimum eller risikoloft | 945 |
+| under minimum eller risikoloft | 1218 |
