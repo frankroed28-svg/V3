@@ -1958,15 +1958,15 @@
  "skips": {
   "gammel pris": 9798,
   "varmer op": 4443,
-  "markedet var med": 171402,
-  "ikke afgjort nok": 38428,
+  "markedet var med": 171741,
+  "ikke afgjort nok": 38488,
   "under minimum eller risikoloft": 2096,
   "for sent": 1
  },
  "liqs": {
-  "Binance": 5132,
-  "Bybit": 3897,
-  "OKX": 3758,
+  "Binance": 5134,
+  "Bybit": 3899,
+  "OKX": 3760,
   "Gate": 3623
  },
  "markets": {
@@ -1978,7 +1978,7 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797247790.7571115,
+ "updated": 1797248092.6759748,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
