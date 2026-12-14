@@ -701,17 +701,17 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797227461.3408716,
- "running": false,
+ "updated": 1797227563.191255,
+ "running": true,
  "feeds": {
-  "OKX": "forbundet",
-  "Bybit": "forbundet",
   "Binance": "forbundet",
+  "Bybit": "forbundet",
+  "OKX": "forbundet",
   "Gate": "forbundet"
  },
  "mu": {
-  "BTC": 0.003,
-  "ETH": 0.003,
+  "BTC": 0.002,
+  "ETH": 0.002,
   "SOL": 0.002,
   "XRP": 0.002,
   "DOGE": 0.002,

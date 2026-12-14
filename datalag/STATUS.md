@@ -1,6 +1,6 @@
 # v3 Forsinkelse, sidste minut af 5-minutters runder (papirpenge)
 
-Opdateret 14/12 06:51. Session slut. Startet 12/12 10:04.
+Opdateret 14/12 06:52. Kører. Startet 12/12 10:04.
 
 | | |
 |---|---|
