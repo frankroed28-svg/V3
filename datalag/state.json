@@ -1956,10 +1956,10 @@
  "since": 1797066273.1968749,
  "cascades": 1786,
  "skips": {
-  "gammel pris": 9837,
+  "gammel pris": 9840,
   "varmer op": 4825,
-  "markedet var med": 176002,
-  "ikke afgjort nok": 38825,
+  "markedet var med": 176245,
+  "ikke afgjort nok": 38964,
   "under minimum eller risikoloft": 2096,
   "for sent": 1
  },
@@ -1978,7 +1978,7 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797252214.0870192,
+ "updated": 1797252515.7477596,
  "running": true,
  "feeds": {
   "OKX": "forbundet",
@@ -1987,8 +1987,8 @@
   "Gate": "forbundet"
  },
  "mu": {
-  "BTC": 0.0057777777777777775,
-  "ETH": 0.005666666666666667,
+  "BTC": 0.0054444444444444445,
+  "ETH": 0.0054444444444444445,
   "SOL": 0.0032222222222222222,
   "XRP": 0.002,
   "DOGE": 0.002,
