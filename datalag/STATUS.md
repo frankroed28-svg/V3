@@ -1,6 +1,6 @@
 # v3 Forsinkelse, sidste minut af 5-minutters runder (papirpenge)
 
-Opdateret 14/12 11:49. Kører. Startet 12/12 10:04.
+Opdateret 14/12 11:54. Kører. Startet 12/12 10:04.
 
 | | |
 |---|---|
@@ -9,7 +9,7 @@ Opdateret 14/12 11:49. Kører. Startet 12/12 10:04.
 | Afgjorte handler | 130 (114 vundet) |
 | Åbne handler | 0 |
 | Betalt i gebyr | $162.15 |
-| Kaskader set | 1731 |
+| Kaskader set | 1732 |
 
 Modellen ventede 91% vundne. Det blev 88%.
 
@@ -44,10 +44,10 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 5075 |
-| Bybit | forbundet | 3867 |
+| Binance | forbundet | 5079 |
+| Bybit | forbundet | 3869 |
 | Gate | forbundet | 3594 |
-| OKX | forbundet | 3707 |
+| OKX | forbundet | 3715 |
 
 ## Markeder på Polymarket
 
@@ -67,7 +67,7 @@ Tjek under kaskader, cirka ét i sekundet.
 
 | Grund | Tjek |
 |---|---|
-| markedet var med | 168722 |
+| markedet var med | 169121 |
 | ikke afgjort nok | 37931 |
 | gammel pris | 9784 |
 | varmer op | 4443 |
