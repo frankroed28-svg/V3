@@ -1,13 +1,13 @@
 # v3 Forsinkelse, sidste minut af 5-minutters runder (papirpenge)
 
-Opdateret 15/12 23:25. Kører. Startet 12/12 10:04.
+Opdateret 15/12 23:30. Kører. Startet 12/12 10:04.
 
 | | |
 |---|---|
-| **Saldo** | **$13,301.30** |
-| Resultat | $+12,801.30 |
-| Afgjorte handler | 222 (193 vundet) |
-| Åbne handler | 1 |
+| **Saldo** | **$13,303.62** |
+| Resultat | $+12,803.62 |
+| Afgjorte handler | 223 (194 vundet) |
+| Åbne handler | 0 |
 | Betalt i gebyr | $377.29 |
 | Kaskader set | 4229 |
 
@@ -19,6 +19,7 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Tid | Mønt | Gæt | Pris | Resultat |
 |---|---|---|---|---|
+| 15/12 23:24 | DOGE | op | 91¢ | $+2.32 |
 | 15/12 20:29 | XRP | op | 75¢ | $+64.81 |
 | 15/12 19:24 | SOL | ned | 70¢ | $+83.32 |
 | 15/12 18:34 | ETH | ned | 71¢ | $-123.47 |
@@ -38,7 +39,6 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | 15/12 16:59 | BNB | ned | 92¢ | $+1.19 |
 | 15/12 16:59 | BTC | ned | 57¢ | $+603.67 |
 | 15/12 16:59 | ETH | ned | 92¢ | $+14.96 |
-| 15/12 16:54 | BNB | op | 91¢ | $+0.45 |
 
 ## Datakilder
 
@@ -67,9 +67,9 @@ Tjek under kaskader, cirka ét i sekundet.
 
 | Grund | Tjek |
 |---|---|
-| markedet var med | 307257 |
-| ikke afgjort nok | 55245 |
-| gammel pris | 10582 |
+| markedet var med | 307565 |
+| ikke afgjort nok | 55292 |
+| gammel pris | 10612 |
 | varmer op | 7488 |
 | under minimum eller risikoloft | 2096 |
 | for sent | 2 |
