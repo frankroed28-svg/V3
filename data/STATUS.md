@@ -1,17 +1,17 @@
 # v3 Liquidation Hunter, 5-minutters runder (papirpenge)
 
-Opdateret 15/12 04:49. Kører. Startet 11/12 22:30.
+Opdateret 15/12 04:54. Kører. Startet 11/12 22:30.
 
 | | |
 |---|---|
-| **Saldo** | **$1,353.19** |
-| Resultat | $+853.19 |
-| Afgjorte handler | 29 (20 vundet) |
-| Åbne handler | 2 |
+| **Saldo** | **$811.91** |
+| Resultat | $+311.91 |
+| Afgjorte handler | 31 (20 vundet) |
+| Åbne handler | 0 |
 | Betalt i gebyr | $59.51 |
-| Kaskader set | 3342 |
+| Kaskader set | 3343 |
 
-Modellen ventede 63% vundne. Det blev 69%.
+Modellen ventede 63% vundne. Det blev 65%.
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -19,6 +19,8 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Tid | Mønt | Gæt | Pris | Resultat |
 |---|---|---|---|---|
+| 15/12 04:43 | BTC | ned | 69¢ | $-270.64 |
+| 15/12 04:43 | ETH | ned | 49¢ | $-270.64 |
 | 15/12 01:01 | BTC | ned | 52¢ | $-338.30 |
 | 14/12 15:33 | ETH | ned | 41¢ | $-422.87 |
 | 14/12 11:51 | BTC | ned | 50¢ | $+337.95 |
@@ -37,17 +39,15 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | 13/12 05:51 | ETH | op | 78¢ | $-10.43 |
 | 13/12 04:56 | BTC | ned | 57¢ | $+7.38 |
 | 13/12 04:11 | BTC | op | 47¢ | $+10.76 |
-| 13/12 04:07 | BTC | op | 85¢ | $+1.68 |
-| 12/12 17:27 | BTC | op | 32¢ | $+15.59 |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 9558 |
+| Binance | forbundet | 9562 |
 | Bybit | forbundet | 9740 |
-| Gate | forbundet | 9096 |
-| OKX | forbundet | 7913 |
+| Gate | forbundet | 9099 |
+| OKX | forbundet | 7914 |
 
 ## Markeder på Polymarket
 
