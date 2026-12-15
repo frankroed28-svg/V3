@@ -1,6 +1,6 @@
 # v3 Liquidation Hunter, 15-minutters runder (papirpenge)
 
-Opdateret 15/12 06:24. Kører. Startet 12/12 09:57.
+Opdateret 15/12 06:29. Kører. Startet 12/12 09:57.
 
 | | |
 |---|---|
@@ -55,7 +55,7 @@ Tjek under kaskader, cirka ét i sekundet.
 
 | Grund | Tjek |
 |---|---|
-| ordrebog uklar | 4661 |
+| ordrebog uklar | 4667 |
 | aftenpause | 2631 |
 | for lille uenighed med markedet | 466 |
 | tom ordrebog | 425 |
