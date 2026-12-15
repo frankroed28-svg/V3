@@ -1,14 +1,14 @@
 # v3 Forsinkelse, sidste minut af 5-minutters runder (papirpenge)
 
-Opdateret 15/12 17:07. Kører. Startet 12/12 10:04.
+Opdateret 15/12 17:12. Kører. Startet 12/12 10:04.
 
 | | |
 |---|---|
-| **Saldo** | **$14,140.37** |
-| Resultat | $+13,640.37 |
-| Afgjorte handler | 209 (184 vundet) |
-| Åbne handler | 4 |
-| Betalt i gebyr | $351.85 |
+| **Saldo** | **$14,926.52** |
+| Resultat | $+14,426.52 |
+| Afgjorte handler | 213 (188 vundet) |
+| Åbne handler | 2 |
+| Betalt i gebyr | $353.01 |
 | Kaskader set | 3780 |
 
 Modellen ventede 91% vundne. Det blev 88%.
@@ -19,6 +19,10 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Tid | Mønt | Gæt | Pris | Resultat |
 |---|---|---|---|---|
+| 15/12 17:04 | BTC | ned | 55¢ | $+760.08 |
+| 15/12 17:04 | SOL | ned | 93¢ | $+6.64 |
+| 15/12 17:04 | XRP | ned | 86¢ | $+4.58 |
+| 15/12 17:04 | ETH | ned | 91¢ | $+14.85 |
 | 15/12 16:59 | SOL | ned | 92¢ | $+1.19 |
 | 15/12 16:59 | XRP | ned | 92¢ | $+1.19 |
 | 15/12 16:59 | DOGE | ned | 92¢ | $+1.19 |
@@ -35,19 +39,15 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | 15/12 16:49 | DOGE | op | 92¢ | $+1.19 |
 | 15/12 16:49 | BTC | op | 51¢ | $+586.28 |
 | 15/12 16:44 | BTC | op | 59¢ | $+407.07 |
-| 15/12 16:44 | BNB | op | 92¢ | $+1.19 |
-| 15/12 16:44 | DOGE | op | 92¢ | $+1.19 |
-| 15/12 16:44 | ETH | op | 92¢ | $+14.96 |
-| 15/12 16:44 | XRP | op | 92¢ | $+0.84 |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 12257 |
-| Bybit | forbundet | 12908 |
-| Gate | forbundet | 12596 |
-| OKX | forbundet | 9082 |
+| Binance | forbundet | 12265 |
+| Bybit | forbundet | 12909 |
+| Gate | forbundet | 12599 |
+| OKX | forbundet | 9096 |
 
 ## Markeder på Polymarket
 
@@ -67,8 +67,8 @@ Tjek under kaskader, cirka ét i sekundet.
 
 | Grund | Tjek |
 |---|---|
-| markedet var med | 283227 |
-| ikke afgjort nok | 51816 |
+| markedet var med | 283510 |
+| ikke afgjort nok | 51820 |
 | gammel pris | 10404 |
 | varmer op | 6468 |
 | under minimum eller risikoloft | 2096 |
