@@ -1,14 +1,14 @@
 # v3 Forsinkelse, sidste minut af 5-minutters runder (papirpenge)
 
-Opdateret 15/12 17:02. Kører. Startet 12/12 10:04.
+Opdateret 15/12 17:07. Kører. Startet 12/12 10:04.
 
 | | |
 |---|---|
-| **Saldo** | **$13,516.99** |
-| Resultat | $+13,016.99 |
-| Afgjorte handler | 203 (178 vundet) |
-| Åbne handler | 6 |
-| Betalt i gebyr | $330.43 |
+| **Saldo** | **$14,140.37** |
+| Resultat | $+13,640.37 |
+| Afgjorte handler | 209 (184 vundet) |
+| Åbne handler | 4 |
+| Betalt i gebyr | $351.85 |
 | Kaskader set | 3780 |
 
 Modellen ventede 91% vundne. Det blev 88%.
@@ -19,6 +19,12 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Tid | Mønt | Gæt | Pris | Resultat |
 |---|---|---|---|---|
+| 15/12 16:59 | SOL | ned | 92¢ | $+1.19 |
+| 15/12 16:59 | XRP | ned | 92¢ | $+1.19 |
+| 15/12 16:59 | DOGE | ned | 92¢ | $+1.19 |
+| 15/12 16:59 | BNB | ned | 92¢ | $+1.19 |
+| 15/12 16:59 | BTC | ned | 57¢ | $+603.67 |
+| 15/12 16:59 | ETH | ned | 92¢ | $+14.96 |
 | 15/12 16:54 | BNB | op | 91¢ | $+0.45 |
 | 15/12 16:54 | ETH | op | 92¢ | $+10.11 |
 | 15/12 16:54 | BTC | op | 55¢ | $+600.13 |
@@ -33,21 +39,15 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | 15/12 16:44 | DOGE | op | 92¢ | $+1.19 |
 | 15/12 16:44 | ETH | op | 92¢ | $+14.96 |
 | 15/12 16:44 | XRP | op | 92¢ | $+0.84 |
-| 15/12 16:44 | SOL | op | 91¢ | $+0.45 |
-| 15/12 16:39 | BTC | op | 59¢ | $+496.87 |
-| 15/12 16:39 | DOGE | op | 91¢ | $+0.45 |
-| 15/12 16:39 | ETH | op | 82¢ | $+47.63 |
-| 15/12 16:39 | XRP | op | 92¢ | $+1.19 |
-| 15/12 16:39 | SOL | op | 92¢ | $+1.19 |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 12246 |
+| Binance | forbundet | 12257 |
 | Bybit | forbundet | 12908 |
-| Gate | forbundet | 12590 |
-| OKX | forbundet | 9073 |
+| Gate | forbundet | 12596 |
+| OKX | forbundet | 9082 |
 
 ## Markeder på Polymarket
 
@@ -67,7 +67,7 @@ Tjek under kaskader, cirka ét i sekundet.
 
 | Grund | Tjek |
 |---|---|
-| markedet var med | 283062 |
+| markedet var med | 283227 |
 | ikke afgjort nok | 51816 |
 | gammel pris | 10404 |
 | varmer op | 6468 |
