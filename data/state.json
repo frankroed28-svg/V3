@@ -439,10 +439,10 @@
   }
  ],
  "since": 1797024611.564217,
- "cascades": 3226,
+ "cascades": 3227,
  "skips": {
   "aftenpause": 4886,
-  "ordrebog uklar": 11307,
+  "ordrebog uklar": 11309,
   "for lille uenighed med markedet": 990,
   "tom ordrebog": 910,
   "for stort spread": 26,
@@ -450,18 +450,12 @@
   "varmer op": 40
  },
  "liqs": {
-  "OKX": 7638,
-  "Binance": 9227,
-  "Gate": 8842,
-  "Bybit": 9595
+  "OKX": 7640,
+  "Binance": 9232,
+  "Gate": 8843,
+  "Bybit": 9596
  },
  "cascade_log": [
-  {
-   "t": 1797295106.000834,
-   "coin": "DOGE",
-   "lam": 0.11293237992623073,
-   "ofi": -0.03263890975310315
-  },
   {
    "t": 1797295107.0017323,
    "coin": "SOL",
@@ -635,6 +629,12 @@
    "coin": "ETH",
    "lam": 0.17168412937242478,
    "ofi": 0.3089579145522044
+  },
+  {
+   "t": 1797297794.0008357,
+   "coin": "ETH",
+   "lam": 0.13097209393892958,
+   "ofi": -0.02570110898722093
   }
  ],
  "markets": {
@@ -646,7 +646,7 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797297785.4786105,
+ "updated": 1797298087.3915079,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
@@ -655,8 +655,8 @@
   "Gate": "forbundet"
  },
  "mu": {
-  "BTC": 0.019111111111111113,
-  "ETH": 0.011222222222222224,
+  "BTC": 0.019333333333333334,
+  "ETH": 0.011444444444444445,
   "SOL": 0.0025555555555555557,
   "XRP": 0.002,
   "DOGE": 0.002,
