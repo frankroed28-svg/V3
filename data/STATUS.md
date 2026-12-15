@@ -1,6 +1,6 @@
 # v3 Liquidation Hunter, 5-minutters runder (papirpenge)
 
-Opdateret 15/12 09:59. Kører. Startet 11/12 22:30.
+Opdateret 15/12 10:04. Kører. Startet 11/12 22:30.
 
 | | |
 |---|---|
@@ -9,7 +9,7 @@ Opdateret 15/12 09:59. Kører. Startet 11/12 22:30.
 | Afgjorte handler | 33 (22 vundet) |
 | Åbne handler | 0 |
 | Betalt i gebyr | $62.87 |
-| Kaskader set | 3755 |
+| Kaskader set | 3758 |
 
 Modellen ventede 64% vundne. Det blev 67%.
 
@@ -44,10 +44,10 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 11182 |
-| Bybit | forbundet | 12002 |
-| Gate | forbundet | 11475 |
-| OKX | forbundet | 9092 |
+| Binance | forbundet | 11200 |
+| Bybit | forbundet | 12008 |
+| Gate | forbundet | 11477 |
+| OKX | forbundet | 9097 |
 
 ## Markeder på Polymarket
 
