@@ -1,17 +1,17 @@
 # v3 Forsinkelse, sidste minut af 5-minutters runder (papirpenge)
 
-Opdateret 15/12 16:57. Kører. Startet 12/12 10:04.
+Opdateret 15/12 17:02. Kører. Startet 12/12 10:04.
 
 | | |
 |---|---|
-| **Saldo** | **$12,906.31** |
-| Resultat | $+12,406.31 |
-| Afgjorte handler | 200 (175 vundet) |
-| Åbne handler | 3 |
-| Betalt i gebyr | $314.09 |
-| Kaskader set | 3773 |
+| **Saldo** | **$13,516.99** |
+| Resultat | $+13,016.99 |
+| Afgjorte handler | 203 (178 vundet) |
+| Åbne handler | 6 |
+| Betalt i gebyr | $330.43 |
+| Kaskader set | 3780 |
 
-Modellen ventede 90% vundne. Det blev 88%.
+Modellen ventede 91% vundne. Det blev 88%.
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -19,6 +19,9 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Tid | Mønt | Gæt | Pris | Resultat |
 |---|---|---|---|---|
+| 15/12 16:54 | BNB | op | 91¢ | $+0.45 |
+| 15/12 16:54 | ETH | op | 92¢ | $+10.11 |
+| 15/12 16:54 | BTC | op | 55¢ | $+600.13 |
 | 15/12 16:49 | ETH | op | 92¢ | $+14.96 |
 | 15/12 16:49 | XRP | op | 92¢ | $+1.19 |
 | 15/12 16:49 | BNB | op | 91¢ | $+0.45 |
@@ -36,18 +39,15 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | 15/12 16:39 | ETH | op | 82¢ | $+47.63 |
 | 15/12 16:39 | XRP | op | 92¢ | $+1.19 |
 | 15/12 16:39 | SOL | op | 92¢ | $+1.19 |
-| 15/12 16:39 | BNB | op | 92¢ | $+1.19 |
-| 15/12 16:34 | DOGE | ned | 92¢ | $+1.19 |
-| 15/12 16:34 | BNB | ned | 92¢ | $+1.19 |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 12198 |
-| Bybit | forbundet | 12881 |
-| Gate | forbundet | 12577 |
-| OKX | forbundet | 9050 |
+| Binance | forbundet | 12246 |
+| Bybit | forbundet | 12908 |
+| Gate | forbundet | 12590 |
+| OKX | forbundet | 9073 |
 
 ## Markeder på Polymarket
 
@@ -67,7 +67,7 @@ Tjek under kaskader, cirka ét i sekundet.
 
 | Grund | Tjek |
 |---|---|
-| markedet var med | 283007 |
+| markedet var med | 283062 |
 | ikke afgjort nok | 51816 |
 | gammel pris | 10404 |
 | varmer op | 6468 |
