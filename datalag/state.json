@@ -3643,22 +3643,22 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797413989.0130594,
- "running": false,
+ "updated": 1797414097.859688,
+ "running": true,
  "feeds": {
+  "Bybit": "forbundet",
   "Binance": "forbundet",
   "OKX": "forbundet",
-  "Bybit": "forbundet",
   "Gate": "forbundet"
  },
  "mu": {
-  "BTC": 0.12011111111111111,
-  "ETH": 0.09311111111111112,
-  "SOL": 0.01588888888888889,
-  "XRP": 0.011333333333333334,
-  "DOGE": 0.02988888888888889,
-  "HYPE": 0.004666666666666667,
-  "BNB": 0.004666666666666667
+  "BTC": 0.002,
+  "ETH": 0.002,
+  "SOL": 0.002,
+  "XRP": 0.002,
+  "DOGE": 0.002,
+  "HYPE": 0.002,
+  "BNB": 0.002
  },
  "cascade_log": [
   {
