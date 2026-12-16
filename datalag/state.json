@@ -1,18 +1,18 @@
 {
- "cash": 13846.425125149039,
+ "cash": 13820.44742514904,
  "open": [
   {
-   "slug": "sol-updown-5m-1797389700",
-   "coin": "SOL",
-   "side": "down",
-   "shares": 326.0,
-   "price": 0.6942331288343558,
-   "fee": 0.691296,
-   "cost": 227.011296,
-   "p": 0.8038736599846154,
-   "p_raw": 0.8038736599846154,
-   "t": 1797389942.4582806,
-   "end": 1797390000
+   "slug": "xrp-updown-5m-1797390000",
+   "coin": "XRP",
+   "side": "up",
+   "shares": 37.0,
+   "price": 0.7,
+   "fee": 0.0777,
+   "cost": 25.9777,
+   "p": 0.8015081487008064,
+   "p_raw": 0.8015081487008064,
+   "t": 1797390240.509982,
+   "end": 1797390300
   }
  ],
  "closed": [
@@ -3495,24 +3495,39 @@
    "end": 1797387600,
    "winner": "up",
    "pnl": 49.10305408029599
+  },
+  {
+   "slug": "sol-updown-5m-1797389700",
+   "coin": "SOL",
+   "side": "down",
+   "shares": 326.0,
+   "price": 0.6942331288343558,
+   "fee": 0.691296,
+   "cost": 227.011296,
+   "p": 0.8038736599846154,
+   "p_raw": 0.8038736599846154,
+   "t": 1797389942.4582806,
+   "end": 1797390000,
+   "winner": "up",
+   "pnl": -227.011296
   }
  ],
  "since": 1797066273.1968749,
  "cascades": 4528,
  "skips": {
-  "gammel pris": 10718,
+  "gammel pris": 10722,
   "varmer op": 7530,
-  "markedet var med": 325473,
-  "ikke afgjort nok": 57515,
+  "markedet var med": 325715,
+  "ikke afgjort nok": 57599,
   "under minimum eller risikoloft": 2096,
   "for sent": 2,
   "datafejl": 1
  },
  "liqs": {
-  "Binance": 14292,
-  "Bybit": 14338,
-  "OKX": 10930,
-  "Gate": 13798
+  "Binance": 14294,
+  "Bybit": 14347,
+  "OKX": 10931,
+  "Gate": 13800
  },
  "markets": {
   "BTC": "\u00e5bent",
@@ -3523,7 +3538,7 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797390164.8404431,
+ "updated": 1797390467.091674,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
@@ -3532,8 +3547,8 @@
   "Gate": "forbundet"
  },
  "mu": {
-  "BTC": 0.01888888888888889,
-  "ETH": 0.015333333333333332,
+  "BTC": 0.016333333333333335,
+  "ETH": 0.015,
   "SOL": 0.0028888888888888888,
   "XRP": 0.002,
   "DOGE": 0.002,
