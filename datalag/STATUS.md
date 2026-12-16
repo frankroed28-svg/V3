@@ -1,15 +1,15 @@
 # v3 Forsinkelse, sidste minut af 5-minutters runder (papirpenge)
 
-Opdateret 16/12 19:13. Kører. Startet 12/12 10:04.
+Opdateret 16/12 19:18. Kører. Startet 12/12 10:04.
 
 | | |
 |---|---|
-| **Saldo** | **$12,294.31** |
-| Resultat | $+11,794.31 |
-| Afgjorte handler | 269 (232 vundet) |
-| Åbne handler | 1 |
+| **Saldo** | **$12,270.87** |
+| Resultat | $+11,770.87 |
+| Afgjorte handler | 270 (232 vundet) |
+| Åbne handler | 0 |
 | Betalt i gebyr | $482.47 |
-| Kaskader set | 5462 |
+| Kaskader set | 5476 |
 
 Modellen ventede 89% vundne. Det blev 86%.
 
@@ -19,6 +19,7 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Tid | Mønt | Gæt | Pris | Resultat |
 |---|---|---|---|---|
+| 16/12 19:09 | BNB | ned | 75¢ | $-23.45 |
 | 16/12 18:44 | HYPE | ned | 87¢ | $+6.44 |
 | 16/12 18:19 | XRP | op | 75¢ | $+7.44 |
 | 16/12 18:19 | BTC | ned | 69¢ | $+951.31 |
@@ -38,16 +39,15 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | 16/12 15:49 | ETH | ned | 85¢ | $+19.75 |
 | 16/12 15:29 | SOL | op | 45¢ | $-385.24 |
 | 16/12 15:24 | HYPE | ned | 79¢ | $+4.22 |
-| 16/12 15:04 | BTC | ned | 70¢ | $+309.25 |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 18154 |
-| Bybit | forbundet | 19367 |
-| Gate | forbundet | 18863 |
-| OKX | forbundet | 13617 |
+| Binance | forbundet | 18183 |
+| Bybit | forbundet | 19447 |
+| Gate | forbundet | 18929 |
+| OKX | forbundet | 13659 |
 
 ## Markeder på Polymarket
 
@@ -67,8 +67,8 @@ Tjek under kaskader, cirka ét i sekundet.
 
 | Grund | Tjek |
 |---|---|
-| markedet var med | 383515 |
-| ikke afgjort nok | 65778 |
+| markedet var med | 383774 |
+| ikke afgjort nok | 65904 |
 | gammel pris | 11082 |
 | varmer op | 8884 |
 | under minimum eller risikoloft | 2096 |
