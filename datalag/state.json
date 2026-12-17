@@ -1,20 +1,6 @@
 {
- "cash": 12604.584706384,
- "open": [
-  {
-   "slug": "hype-updown-5m-1797483000",
-   "coin": "HYPE",
-   "side": "down",
-   "shares": 165.0,
-   "price": 0.666969696969697,
-   "fee": 0.365965,
-   "cost": 110.415965,
-   "p": 0.7596282740496239,
-   "p_raw": 0.7596282740496239,
-   "t": 1797483275.4466057,
-   "end": 1797483300
-  }
- ],
+ "cash": 12769.584706384,
+ "open": [],
  "closed": [
   {
    "slug": "sol-updown-5m-1797072600",
@@ -4350,23 +4336,38 @@
    "end": 1797482400,
    "winner": "down",
    "pnl": 1.3899200000000005
+  },
+  {
+   "slug": "hype-updown-5m-1797483000",
+   "coin": "HYPE",
+   "side": "down",
+   "shares": 165.0,
+   "price": 0.666969696969697,
+   "fee": 0.365965,
+   "cost": 110.415965,
+   "p": 0.7596282740496239,
+   "p_raw": 0.7596282740496239,
+   "t": 1797483275.4466057,
+   "end": 1797483300,
+   "winner": "down",
+   "pnl": 54.584035
   }
  ],
  "since": 1797066273.1968749,
  "cascades": 6003,
  "skips": {
-  "gammel pris": 11399,
+  "gammel pris": 11407,
   "varmer op": 9665,
-  "markedet var med": 424901,
-  "ikke afgjort nok": 72060,
+  "markedet var med": 425270,
+  "ikke afgjort nok": 72068,
   "under minimum eller risikoloft": 2099,
   "for sent": 3,
   "datafejl": 2
  },
  "liqs": {
   "Binance": 19895,
-  "Bybit": 21107,
-  "OKX": 14950,
+  "Bybit": 21108,
+  "OKX": 14951,
   "Gate": 20207
  },
  "markets": {
@@ -4378,7 +4379,7 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797483513.451804,
+ "updated": 1797483815.3959537,
  "running": true,
  "feeds": {
   "Bybit": "forbundet",
