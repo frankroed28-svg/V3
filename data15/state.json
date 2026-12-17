@@ -229,41 +229,23 @@
   }
  ],
  "since": 1797065868.290922,
- "cascades": 6440,
+ "cascades": 6443,
  "skips": {
-  "ordrebog uklar": 12261,
+  "ordrebog uklar": 12266,
   "for lille uenighed med markedet": 1019,
   "tom ordrebog": 955,
   "pris for h\u00f8j eller lav": 17,
   "aftenpause": 4015,
   "for stort spread": 13,
-  "varmer op": 181
+  "varmer op": 183
  },
  "liqs": {
-  "Gate": 21807,
-  "Binance": 21359,
-  "OKX": 15863,
+  "Gate": 21808,
+  "Binance": 21363,
+  "OKX": 15864,
   "Bybit": 22322
  },
  "cascade_log": [
-  {
-   "t": 1797517349.0001934,
-   "coin": "ETH",
-   "lam": 0.2200096086891025,
-   "ofi": -0.1380383578655283
-  },
-  {
-   "t": 1797517350.0013645,
-   "coin": "SOL",
-   "lam": 0.16996409179276473,
-   "ofi": -0.09234377400492302
-  },
-  {
-   "t": 1797517352.00072,
-   "coin": "XRP",
-   "lam": 0.11086019074492848,
-   "ofi": -0.2056840358986466
-  },
   {
    "t": 1797517504.0009363,
    "coin": "ETH",
@@ -425,6 +407,24 @@
    "coin": "ETH",
    "lam": 0.1843106706969032,
    "ofi": 0.1189917503277516
+  },
+  {
+   "t": 1797518631.001134,
+   "coin": "ETH",
+   "lam": 0.11480370492774965,
+   "ofi": 0.5621156005819427
+  },
+  {
+   "t": 1797518640.000591,
+   "coin": "ETH",
+   "lam": 0.10692533451473159,
+   "ofi": -0.12937808983888974
+  },
+  {
+   "t": 1797518642.0002155,
+   "coin": "ETH",
+   "lam": 0.1437982188674816,
+   "ofi": -0.03972713445193153
   }
  ],
  "markets": {
@@ -436,19 +436,19 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797518548.2029505,
- "running": false,
+ "updated": 1797518648.9419634,
+ "running": true,
  "feeds": {
-  "Binance": "forbundet",
   "Bybit": "forbundet",
-  "Gate": "forbundet",
-  "OKX": "forbundet"
+  "Binance": "forbundet",
+  "OKX": "forbundet",
+  "Gate": "forbundet"
  },
  "mu": {
-  "BTC": 0.025333333333333336,
-  "ETH": 0.025444444444444443,
-  "SOL": 0.0044444444444444444,
-  "XRP": 0.006777777777777778,
+  "BTC": 0.002,
+  "ETH": 0.002666666666666667,
+  "SOL": 0.002,
+  "XRP": 0.002,
   "DOGE": 0.002,
   "HYPE": 0.002,
   "BNB": 0.002
