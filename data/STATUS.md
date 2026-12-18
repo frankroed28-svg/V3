@@ -1,6 +1,6 @@
 # v3 Liquidation Hunter, 5-minutters runder (papirpenge)
 
-Opdateret 18/12 03:10. Kører. Startet 11/12 22:30.
+Opdateret 18/12 03:11. Session slut. Startet 11/12 22:30.
 
 | | |
 |---|---|
@@ -47,7 +47,7 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | Binance | forbundet | 25240 |
 | Bybit | forbundet | 26020 |
 | Gate | forbundet | 26359 |
-| OKX | forbundet | 20038 |
+| OKX | forbundet | 20039 |
 
 ## Markeder på Polymarket
 
