@@ -1,6 +1,6 @@
 # v3 Liquidation Hunter, 5-minutters runder (papirpenge)
 
-Opdateret 18/12 14:41. Kører. Startet 11/12 22:30.
+Opdateret 18/12 14:42. Session slut. Startet 11/12 22:30.
 
 | | |
 |---|---|
