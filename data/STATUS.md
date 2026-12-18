@@ -1,13 +1,13 @@
 # v3 Liquidation Hunter, 5-minutters runder (papirpenge)
 
-Opdateret 18/12 09:39. Kører. Startet 11/12 22:30.
+Opdateret 18/12 09:44. Kører. Startet 11/12 22:30.
 
 | | |
 |---|---|
-| **Saldo** | **$1,049.61** |
-| Resultat | $+549.61 |
-| Afgjorte handler | 54 (37 vundet) |
-| Åbne handler | 1 |
+| **Saldo** | **$1,119.72** |
+| Resultat | $+619.72 |
+| Afgjorte handler | 55 (38 vundet) |
+| Åbne handler | 0 |
 | Betalt i gebyr | $119.38 |
 | Kaskader set | 7964 |
 
@@ -19,6 +19,7 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Tid | Mønt | Gæt | Pris | Resultat |
 |---|---|---|---|---|
+| 18/12 09:32 | BTC | ned | 74¢ | $+70.12 |
 | 18/12 03:02 | BTC | ned | 81¢ | $+44.80 |
 | 18/12 00:13 | ETH | ned | 72¢ | $+72.76 |
 | 17/12 15:31 | ETH | op | 80¢ | $+43.96 |
@@ -38,7 +39,6 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | 15/12 16:49 | BTC | op | 51¢ | $+105.08 |
 | 15/12 14:33 | BTC | op | 25¢ | $-143.73 |
 | 15/12 12:57 | BTC | op | 30¢ | $-179.66 |
-| 15/12 11:38 | BTC | op | 23¢ | $-211.16 |
 
 ## Datakilder
 
