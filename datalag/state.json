@@ -5228,8 +5228,8 @@
  "skips": {
   "gammel pris": 13317,
   "varmer op": 12452,
-  "markedet var med": 579194,
-  "ikke afgjort nok": 96621,
+  "markedet var med": 579507,
+  "ikke afgjort nok": 96693,
   "under minimum eller risikoloft": 2099,
   "for sent": 3,
   "datafejl": 3
@@ -5249,7 +5249,7 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797628954.569594,
+ "updated": 1797629256.592993,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
@@ -5258,10 +5258,10 @@
   "Gate": "forbundet"
  },
  "mu": {
-  "BTC": 0.01588888888888889,
-  "ETH": 0.017666666666666667,
-  "SOL": 0.007000000000000001,
-  "XRP": 0.002444444444444445,
+  "BTC": 0.014555555555555556,
+  "ETH": 0.01622222222222222,
+  "SOL": 0.0064444444444444445,
+  "XRP": 0.0023333333333333335,
   "DOGE": 0.002,
   "HYPE": 0.002,
   "BNB": 0.002
