@@ -5224,21 +5224,21 @@
   }
  ],
  "since": 1797066273.1968749,
- "cascades": 8259,
+ "cascades": 8260,
  "skips": {
-  "gammel pris": 13277,
+  "gammel pris": 13280,
   "varmer op": 12452,
-  "markedet var med": 575856,
-  "ikke afgjort nok": 96150,
+  "markedet var med": 576122,
+  "ikke afgjort nok": 96266,
   "under minimum eller risikoloft": 2099,
   "for sent": 3,
   "datafejl": 3
  },
  "liqs": {
-  "Binance": 28120,
+  "Binance": 28122,
   "Bybit": 28114,
-  "OKX": 21536,
-  "Gate": 28904
+  "OKX": 21540,
+  "Gate": 28905
  },
  "markets": {
   "BTC": "\u00e5bent",
@@ -5249,7 +5249,7 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797625933.7057354,
+ "updated": 1797626235.7280397,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
@@ -5258,21 +5258,15 @@
   "Gate": "forbundet"
  },
  "mu": {
-  "BTC": 0.018333333333333333,
-  "ETH": 0.010111111111111112,
-  "SOL": 0.003,
+  "BTC": 0.017888888888888888,
+  "ETH": 0.010000000000000002,
+  "SOL": 0.0032222222222222222,
   "XRP": 0.002,
   "DOGE": 0.002,
   "HYPE": 0.002,
   "BNB": 0.002
  },
  "cascade_log": [
-  {
-   "t": 1797623905.0005918,
-   "coin": "BTC",
-   "lam": 0.1414124240243201,
-   "ofi": 0.16408800587898223
-  },
   {
    "t": 1797624152.0007653,
    "coin": "ETH",
@@ -5446,6 +5440,12 @@
    "coin": "ETH",
    "lam": 0.12017555373953362,
    "ofi": 0.6304064282555335
+  },
+  {
+   "t": 1797626055.0010216,
+   "coin": "BTC",
+   "lam": 0.13420473055494744,
+   "ofi": -0.020979524649280476
   }
  ]
 }
