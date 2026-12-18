@@ -1,6 +1,6 @@
 # v3 Forsinkelse, sidste minut af 5-minutters runder (papirpenge)
 
-Opdateret 18/12 14:29. Session slut. Startet 12/12 10:04.
+Opdateret 18/12 14:31. Kører. Startet 12/12 10:04.
 
 | | |
 |---|---|
@@ -67,8 +67,8 @@ Tjek under kaskader, cirka ét i sekundet.
 |---|---|
 | markedet var med | 548226 |
 | ikke afgjort nok | 92890 |
-| gammel pris | 13104 |
-| varmer op | 11607 |
+| gammel pris | 13118 |
+| varmer op | 11684 |
 | under minimum eller risikoloft | 2099 |
 | for sent | 3 |
 | datafejl | 3 |
