@@ -1051,8 +1051,8 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797601366.7445428,
- "running": false,
+ "updated": 1797601471.942909,
+ "running": true,
  "feeds": {
   "Binance": "forbundet",
   "Bybit": "forbundet",
@@ -1060,12 +1060,12 @@
   "Gate": "forbundet"
  },
  "mu": {
-  "BTC": 0.05655555555555556,
-  "ETH": 0.028888888888888888,
-  "SOL": 0.012555555555555556,
-  "XRP": 0.010000000000000002,
-  "DOGE": 0.0033333333333333335,
-  "HYPE": 0.003,
+  "BTC": 0.002,
+  "ETH": 0.002,
+  "SOL": 0.002,
+  "XRP": 0.002,
+  "DOGE": 0.002,
+  "HYPE": 0.002,
   "BNB": 0.002
  }
 }
