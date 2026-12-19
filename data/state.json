@@ -872,8 +872,8 @@
  "liqs": {
   "OKX": 25036,
   "Binance": 31484,
-  "Gate": 33744,
-  "Bybit": 31967
+  "Gate": 33745,
+  "Bybit": 31970
  },
  "cascade_log": [
   {
@@ -1066,7 +1066,7 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797690756.4700234,
+ "updated": 1797691058.3813162,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
@@ -1075,7 +1075,7 @@
   "Gate": "forbundet"
  },
  "mu": {
-  "BTC": 0.003777777777777778,
+  "BTC": 0.003888888888888889,
   "ETH": 0.008333333333333333,
   "SOL": 0.002,
   "XRP": 0.002,
