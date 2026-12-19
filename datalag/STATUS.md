@@ -1,13 +1,13 @@
 # v3 Forsinkelse, sidste minut af 5-minutters runder (papirpenge)
 
-Opdateret 19/12 14:13. Kører. Startet 12/12 10:04.
+Opdateret 19/12 14:18. Kører. Startet 12/12 10:04.
 
 | | |
 |---|---|
-| **Saldo** | **$11,655.30** |
-| Resultat | $+11,155.30 |
-| Afgjorte handler | 378 (306 vundet) |
-| Åbne handler | 1 |
+| **Saldo** | **$11,233.60** |
+| Resultat | $+10,733.60 |
+| Afgjorte handler | 379 (306 vundet) |
+| Åbne handler | 0 |
 | Betalt i gebyr | $833.78 |
 | Kaskader set | 8964 |
 
@@ -17,6 +17,7 @@ Modellen ventede 87% vundne. Det blev 81%.
 
 | Tid | Mønt | Gæt | Pris | Resultat |
 |---|---|---|---|---|
+| 19/12 14:09 | ETH | op | 72¢ | $-421.70 |
 | 19/12 13:59 | ETH | ned | 71¢ | $+286.52 |
 | 19/12 12:49 | BNB | op | 72¢ | $+1.39 |
 | 19/12 12:19 | DOGE | op | 70¢ | $+1.79 |
@@ -36,7 +37,6 @@ Modellen ventede 87% vundne. Det blev 81%.
 | 19/12 03:44 | BNB | ned | 74¢ | $-14.84 |
 | 19/12 03:29 | HYPE | ned | 77¢ | $+1.14 |
 | 19/12 02:59 | BNB | ned | 92¢ | $+6.02 |
-| 19/12 02:29 | SOL | ned | 43¢ | $-246.65 |
 
 ## Datakilder
 
@@ -65,9 +65,9 @@ Tjek under kaskader, cirka ét i sekundet.
 
 | Grund | Tjek |
 |---|---|
-| markedet var med | 639150 |
-| ikke afgjort nok | 106049 |
-| gammel pris | 14427 |
+| markedet var med | 639484 |
+| ikke afgjort nok | 106091 |
+| gammel pris | 14436 |
 | varmer op | 13695 |
 | under minimum eller risikoloft | 2099 |
 | for sent | 3 |
