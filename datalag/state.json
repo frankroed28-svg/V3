@@ -5736,10 +5736,10 @@
  "since": 1797066273.1968749,
  "cascades": 9008,
  "skips": {
-  "gammel pris": 14777,
+  "gammel pris": 14803,
   "varmer op": 13695,
-  "markedet var med": 646878,
-  "ikke afgjort nok": 107566,
+  "markedet var med": 647233,
+  "ikke afgjort nok": 107582,
   "under minimum eller risikoloft": 2099,
   "for sent": 3,
   "datafejl": 3
@@ -5759,7 +5759,7 @@
   "HYPE": "\u00e5bent",
   "BNB": "\u00e5bent"
  },
- "updated": 1797693558.1906238,
+ "updated": 1797693859.6155531,
  "running": true,
  "feeds": {
   "Bybit": "forbundet",
